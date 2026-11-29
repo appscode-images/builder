@@ -20,14 +20,14 @@ Blocks:
       GitFetch: ""
   Directory: chronograf/1.10
   File: ""
-  GitCommit: f49180e6d0f4acee8c9f8672342cf4496d81b99b
+  GitCommit: f782d9a9dfbb799a6fb3e0b3f013bee405f20522
   Tags:
   - "1.10"
   - 1.10.9
 - Architectures: null
   Directory: chronograf/1.10/alpine
   File: ""
-  GitCommit: f49180e6d0f4acee8c9f8672342cf4496d81b99b
+  GitCommit: f782d9a9dfbb799a6fb3e0b3f013bee405f20522
   Tags:
   - 1.10-alpine
   - 1.10.9-alpine
@@ -46,19 +46,43 @@ Blocks:
       GitFetch: ""
   Directory: chronograf/1.11
   File: ""
-  GitCommit: f49180e6d0f4acee8c9f8672342cf4496d81b99b
+  GitCommit: f782d9a9dfbb799a6fb3e0b3f013bee405f20522
   Tags:
   - "1.11"
-  - 1.11.7
+  - 1.11.8
   - latest
+- Architectures: null
+  Directory: chronograf/1.11/alpine
+  File: ""
+  GitCommit: f782d9a9dfbb799a6fb3e0b3f013bee405f20522
+  Tags:
+  - 1.11-alpine
+  - 1.11.8-alpine
+  - alpine
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: chronograf/1.11
+  File: ""
+  GitCommit: f49180e6d0f4acee8c9f8672342cf4496d81b99b
+  Tags:
+  - 1.11.7
 - Architectures: null
   Directory: chronograf/1.11/alpine
   File: ""
   GitCommit: f49180e6d0f4acee8c9f8672342cf4496d81b99b
   Tags:
-  - 1.11-alpine
   - 1.11.7-alpine
-  - alpine
 - Architectures:
     amd64:
       Architecture: amd64
@@ -2306,6 +2330,8 @@ KnownTags:
   1.11.6-alpine: {}
   1.11.7: {}
   1.11.7-alpine: {}
+  1.11.8: {}
+  1.11.8-alpine: {}
   alpine: {}
   latest: {}
 Name: chronograf

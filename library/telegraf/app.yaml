@@ -20,7 +20,7 @@ Blocks:
       GitFetch: ""
   Directory: telegraf/1.38
   File: ""
-  GitCommit: e1f46905e9368e1da6094f4668ef1839068c96e1
+  GitCommit: 2c1cbf719472aa46f4b2a430949564b73c184dec
   Tags:
   - "1.38"
   - 1.38.4
@@ -39,7 +39,7 @@ Blocks:
       GitFetch: ""
   Directory: telegraf/1.38/alpine
   File: ""
-  GitCommit: e1f46905e9368e1da6094f4668ef1839068c96e1
+  GitCommit: 2c1cbf719472aa46f4b2a430949564b73c184dec
   Tags:
   - 1.38-alpine
   - 1.38.4-alpine
@@ -64,7 +64,7 @@ Blocks:
       GitFetch: ""
   Directory: telegraf/1.39
   File: ""
-  GitCommit: e1f46905e9368e1da6094f4668ef1839068c96e1
+  GitCommit: 2c1cbf719472aa46f4b2a430949564b73c184dec
   Tags:
   - "1.39"
   - 1.39.3
@@ -83,7 +83,7 @@ Blocks:
       GitFetch: ""
   Directory: telegraf/1.39/alpine
   File: ""
-  GitCommit: e1f46905e9368e1da6094f4668ef1839068c96e1
+  GitCommit: 2c1cbf719472aa46f4b2a430949564b73c184dec
   Tags:
   - 1.39-alpine
   - 1.39.3-alpine
@@ -108,11 +108,75 @@ Blocks:
       GitFetch: ""
   Directory: telegraf/1.40
   File: ""
-  GitCommit: e1f46905e9368e1da6094f4668ef1839068c96e1
+  GitCommit: 2c1cbf719472aa46f4b2a430949564b73c184dec
   Tags:
   - "1.40"
-  - 1.40.3
+  - 1.40.4
   - latest
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: telegraf/1.40/alpine
+  File: ""
+  GitCommit: 2c1cbf719472aa46f4b2a430949564b73c184dec
+  Tags:
+  - 1.40-alpine
+  - 1.40.4-alpine
+  - alpine
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: telegraf/1.40/scratch
+  File: ""
+  GitCommit: 2c1cbf719472aa46f4b2a430949564b73c184dec
+  Tags:
+  - 1.40-scratch
+  - 1.40.4-scratch
+  - scratch
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: telegraf/1.40
+  File: ""
+  GitCommit: e1f46905e9368e1da6094f4668ef1839068c96e1
+  Tags:
+  - 1.40.3
 - Architectures:
     amd64:
       Architecture: amd64
@@ -130,9 +194,7 @@ Blocks:
   File: ""
   GitCommit: e1f46905e9368e1da6094f4668ef1839068c96e1
   Tags:
-  - 1.40-alpine
   - 1.40.3-alpine
-  - alpine
 - Architectures:
     amd64:
       Architecture: amd64
@@ -150,9 +212,7 @@ Blocks:
   File: ""
   GitCommit: e1f46905e9368e1da6094f4668ef1839068c96e1
   Tags:
-  - 1.40-scratch
   - 1.40.3-scratch
-  - scratch
 - Architectures:
     amd64:
       Architecture: amd64
@@ -6832,6 +6892,9 @@ KnownTags:
   1.40.3: {}
   1.40.3-alpine: {}
   1.40.3-scratch: {}
+  1.40.4: {}
+  1.40.4-alpine: {}
+  1.40.4-scratch: {}
   alpine: {}
   latest: {}
   scratch: {}

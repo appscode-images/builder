@@ -4854,6 +4854,12 @@
     "8-fpm-bullseye": {},
     "8-fpm-buster": {},
     "8-fpm-trixie": {},
+    "8-nts": {},
+    "8-nts-alpine": {},
+    "8-nts-alpine3.23": {},
+    "8-nts-alpine3.24": {},
+    "8-nts-bookworm": {},
+    "8-nts-trixie": {},
     "8-trixie": {},
     "8-zts": {},
     "8-zts-alpine": {},
@@ -15514,6 +15520,12 @@
     "8.6-fpm-alpine3.24": {},
     "8.6-fpm-bookworm": {},
     "8.6-fpm-trixie": {},
+    "8.6-nts": {},
+    "8.6-nts-alpine": {},
+    "8.6-nts-alpine3.23": {},
+    "8.6-nts-alpine3.24": {},
+    "8.6-nts-bookworm": {},
+    "8.6-nts-trixie": {},
     "8.6-rc": {},
     "8.6-rc-alpine": {},
     "8.6-rc-alpine3.23": {},
@@ -15542,6 +15554,12 @@
     "8.6-rc-zts-bookworm": {},
     "8.6-rc-zts-trixie": {},
     "8.6-trixie": {},
+    "8.6-zts": {},
+    "8.6-zts-alpine": {},
+    "8.6-zts-alpine3.23": {},
+    "8.6-zts-alpine3.24": {},
+    "8.6-zts-bookworm": {},
+    "8.6-zts-trixie": {},
     "8.6.0": {},
     "8.6.0-alpine": {},
     "8.6.0-alpine3.23": {},
@@ -15562,7 +15580,19 @@
     "8.6.0-fpm-alpine3.24": {},
     "8.6.0-fpm-bookworm": {},
     "8.6.0-fpm-trixie": {},
+    "8.6.0-nts": {},
+    "8.6.0-nts-alpine": {},
+    "8.6.0-nts-alpine3.23": {},
+    "8.6.0-nts-alpine3.24": {},
+    "8.6.0-nts-bookworm": {},
+    "8.6.0-nts-trixie": {},
     "8.6.0-trixie": {},
+    "8.6.0-zts": {},
+    "8.6.0-zts-alpine": {},
+    "8.6.0-zts-alpine3.23": {},
+    "8.6.0-zts-alpine3.24": {},
+    "8.6.0-zts-bookworm": {},
+    "8.6.0-zts-trixie": {},
     "8.6.0RC2": {},
     "8.6.0RC2-alpine": {},
     "8.6.0RC2-alpine3.23": {},
@@ -15925,6 +15955,12 @@
     "fpm-trixie": {},
     "jessie": {},
     "latest": {},
+    "nts": {},
+    "nts-alpine": {},
+    "nts-alpine3.23": {},
+    "nts-alpine3.24": {},
+    "nts-bookworm": {},
+    "nts-trixie": {},
     "rc": {},
     "rc-alpine": {},
     "rc-alpine3.10": {},
@@ -16000,6 +16036,10 @@
         "8.6-cli-trixie",
         "8-cli-trixie",
         "cli-trixie",
+        "8.6.0-zts-trixie",
+        "8.6-zts-trixie",
+        "8-zts-trixie",
+        "zts-trixie",
         "8.6.0-trixie",
         "8.6-trixie",
         "8-trixie",
@@ -16008,6 +16048,10 @@
         "8.6-cli",
         "8-cli",
         "cli",
+        "8.6.0-zts",
+        "8.6-zts",
+        "8-zts",
+        "zts",
         "8.6.0",
         "8.6",
         "8",
@@ -16223,10 +16267,87 @@
     },
     {
       "Tags": [
+        "8.6.0-nts-trixie",
+        "8.6-nts-trixie",
+        "8-nts-trixie",
+        "nts-trixie",
+        "8.6.0-nts",
+        "8.6-nts",
+        "8-nts",
+        "nts"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v5": {
+          "Architecture": "arm32v5",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "s390x": {
+          "Architecture": "s390x",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "b818334584b5da533ccae4c0886724d1d6a2417e",
+      "Directory": "8.6/trixie/nts",
+      "File": ""
+    },
+    {
+      "Tags": [
         "8.6.0-cli-bookworm",
         "8.6-cli-bookworm",
         "8-cli-bookworm",
         "cli-bookworm",
+        "8.6.0-zts-bookworm",
+        "8.6-zts-bookworm",
+        "8-zts-bookworm",
+        "zts-bookworm",
         "8.6.0-bookworm",
         "8.6-bookworm",
         "8-bookworm",
@@ -16371,10 +16492,62 @@
     },
     {
       "Tags": [
+        "8.6.0-nts-bookworm",
+        "8.6-nts-bookworm",
+        "8-nts-bookworm",
+        "nts-bookworm"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "b818334584b5da533ccae4c0886724d1d6a2417e",
+      "Directory": "8.6/bookworm/nts",
+      "File": ""
+    },
+    {
+      "Tags": [
         "8.6.0-cli-alpine3.24",
         "8.6-cli-alpine3.24",
         "8-cli-alpine3.24",
         "cli-alpine3.24",
+        "8.6.0-zts-alpine3.24",
+        "8.6-zts-alpine3.24",
+        "8-zts-alpine3.24",
+        "zts-alpine3.24",
         "8.6.0-alpine3.24",
         "8.6-alpine3.24",
         "8-alpine3.24",
@@ -16383,6 +16556,10 @@
         "8.6-cli-alpine",
         "8-cli-alpine",
         "cli-alpine",
+        "8.6.0-zts-alpine",
+        "8.6-zts-alpine",
+        "8-zts-alpine",
+        "zts-alpine",
         "8.6.0-alpine",
         "8.6-alpine",
         "8-alpine",
@@ -16525,10 +16702,87 @@
     },
     {
       "Tags": [
+        "8.6.0-nts-alpine3.24",
+        "8.6-nts-alpine3.24",
+        "8-nts-alpine3.24",
+        "nts-alpine3.24",
+        "8.6.0-nts-alpine",
+        "8.6-nts-alpine",
+        "8-nts-alpine",
+        "nts-alpine"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v6": {
+          "Architecture": "arm32v6",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "s390x": {
+          "Architecture": "s390x",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "b818334584b5da533ccae4c0886724d1d6a2417e",
+      "Directory": "8.6/alpine3.24/nts",
+      "File": ""
+    },
+    {
+      "Tags": [
         "8.6.0-cli-alpine3.23",
         "8.6-cli-alpine3.23",
         "8-cli-alpine3.23",
         "cli-alpine3.23",
+        "8.6.0-zts-alpine3.23",
+        "8.6-zts-alpine3.23",
+        "8-zts-alpine3.23",
+        "zts-alpine3.23",
         "8.6.0-alpine3.23",
         "8.6-alpine3.23",
         "8-alpine3.23",
@@ -16663,6 +16917,75 @@
       },
       "GitCommit": "3b25f4162a9bd144d3f447d03cb8fe16c0d2c9cc",
       "Directory": "8.6/alpine3.23/fpm",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "8.6.0-nts-alpine3.23",
+        "8.6-nts-alpine3.23",
+        "8-nts-alpine3.23",
+        "nts-alpine3.23"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v6": {
+          "Architecture": "arm32v6",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "s390x": {
+          "Architecture": "s390x",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "b818334584b5da533ccae4c0886724d1d6a2417e",
+      "Directory": "8.6/alpine3.23/nts",
       "File": ""
     },
     {
@@ -20812,257 +21135,6 @@
       },
       "GitCommit": "b2d8ba085a7b04175b33e23c0e3603dd6b6e34a9",
       "Directory": "8.6-rc/alpine3.23/fpm",
-      "File": ""
-    },
-    {
-      "Tags": [
-        "8-zts-trixie",
-        "zts-trixie",
-        "8-zts",
-        "zts"
-      ],
-      "Architectures": {
-        "amd64": {
-          "Architecture": "amd64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm32v5": {
-          "Architecture": "arm32v5",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm32v7": {
-          "Architecture": "arm32v7",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm64v8": {
-          "Architecture": "arm64v8",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "i386": {
-          "Architecture": "i386",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "ppc64le": {
-          "Architecture": "ppc64le",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "riscv64": {
-          "Architecture": "riscv64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "s390x": {
-          "Architecture": "s390x",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        }
-      },
-      "GitCommit": "8f7cce49542f60a52d87a852a46a734cc1de78fc",
-      "Directory": "8.5/trixie/zts",
-      "File": ""
-    },
-    {
-      "Tags": [
-        "8-zts-bookworm",
-        "zts-bookworm"
-      ],
-      "Architectures": {
-        "amd64": {
-          "Architecture": "amd64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm32v7": {
-          "Architecture": "arm32v7",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm64v8": {
-          "Architecture": "arm64v8",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "i386": {
-          "Architecture": "i386",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "ppc64le": {
-          "Architecture": "ppc64le",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        }
-      },
-      "GitCommit": "8f7cce49542f60a52d87a852a46a734cc1de78fc",
-      "Directory": "8.5/bookworm/zts",
-      "File": ""
-    },
-    {
-      "Tags": [
-        "8-zts-alpine3.24",
-        "zts-alpine3.24",
-        "8-zts-alpine",
-        "zts-alpine"
-      ],
-      "Architectures": {
-        "amd64": {
-          "Architecture": "amd64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm32v6": {
-          "Architecture": "arm32v6",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm32v7": {
-          "Architecture": "arm32v7",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm64v8": {
-          "Architecture": "arm64v8",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "i386": {
-          "Architecture": "i386",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "ppc64le": {
-          "Architecture": "ppc64le",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "riscv64": {
-          "Architecture": "riscv64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "s390x": {
-          "Architecture": "s390x",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        }
-      },
-      "GitCommit": "8f7cce49542f60a52d87a852a46a734cc1de78fc",
-      "Directory": "8.5/alpine3.24/zts",
-      "File": ""
-    },
-    {
-      "Tags": [
-        "8-zts-alpine3.23",
-        "zts-alpine3.23"
-      ],
-      "Architectures": {
-        "amd64": {
-          "Architecture": "amd64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm32v6": {
-          "Architecture": "arm32v6",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm32v7": {
-          "Architecture": "arm32v7",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm64v8": {
-          "Architecture": "arm64v8",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "i386": {
-          "Architecture": "i386",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "ppc64le": {
-          "Architecture": "ppc64le",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "riscv64": {
-          "Architecture": "riscv64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "s390x": {
-          "Architecture": "s390x",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        }
-      },
-      "GitCommit": "8f7cce49542f60a52d87a852a46a734cc1de78fc",
-      "Directory": "8.5/alpine3.23/zts",
       "File": ""
     },
     {

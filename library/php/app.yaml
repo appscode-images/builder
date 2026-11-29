@@ -56,6 +56,10 @@ Blocks:
   - 8.6-cli-trixie
   - 8-cli-trixie
   - cli-trixie
+  - 8.6.0-zts-trixie
+  - 8.6-zts-trixie
+  - 8-zts-trixie
+  - zts-trixie
   - 8.6.0-trixie
   - 8.6-trixie
   - 8-trixie
@@ -64,6 +68,10 @@ Blocks:
   - 8.6-cli
   - 8-cli
   - cli
+  - 8.6.0-zts
+  - 8.6-zts
+  - 8-zts
+  - zts
   - 8.6.0
   - "8.6"
   - "8"
@@ -197,6 +205,67 @@ Blocks:
       File: ""
       GitCommit: ""
       GitFetch: ""
+    arm32v5:
+      Architecture: arm32v5
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 8.6/trixie/nts
+  File: ""
+  GitCommit: b818334584b5da533ccae4c0886724d1d6a2417e
+  Tags:
+  - 8.6.0-nts-trixie
+  - 8.6-nts-trixie
+  - 8-nts-trixie
+  - nts-trixie
+  - 8.6.0-nts
+  - 8.6-nts
+  - 8-nts
+  - nts
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
     arm32v7:
       Architecture: arm32v7
       Directory: ""
@@ -229,6 +298,10 @@ Blocks:
   - 8.6-cli-bookworm
   - 8-cli-bookworm
   - cli-bookworm
+  - 8.6.0-zts-bookworm
+  - 8.6-zts-bookworm
+  - 8-zts-bookworm
+  - zts-bookworm
   - 8.6.0-bookworm
   - 8.6-bookworm
   - 8-bookworm
@@ -318,6 +391,45 @@ Blocks:
       File: ""
       GitCommit: ""
       GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 8.6/bookworm/nts
+  File: ""
+  GitCommit: b818334584b5da533ccae4c0886724d1d6a2417e
+  Tags:
+  - 8.6.0-nts-bookworm
+  - 8.6-nts-bookworm
+  - 8-nts-bookworm
+  - nts-bookworm
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
     arm32v6:
       Architecture: arm32v6
       Directory: ""
@@ -368,6 +480,10 @@ Blocks:
   - 8.6-cli-alpine3.24
   - 8-cli-alpine3.24
   - cli-alpine3.24
+  - 8.6.0-zts-alpine3.24
+  - 8.6-zts-alpine3.24
+  - 8-zts-alpine3.24
+  - zts-alpine3.24
   - 8.6.0-alpine3.24
   - 8.6-alpine3.24
   - 8-alpine3.24
@@ -376,6 +492,10 @@ Blocks:
   - 8.6-cli-alpine
   - 8-cli-alpine
   - cli-alpine
+  - 8.6.0-zts-alpine
+  - 8.6-zts-alpine
+  - 8-zts-alpine
+  - zts-alpine
   - 8.6.0-alpine
   - 8.6-alpine
   - 8-alpine
@@ -490,6 +610,67 @@ Blocks:
       File: ""
       GitCommit: ""
       GitFetch: ""
+  Directory: 8.6/alpine3.24/nts
+  File: ""
+  GitCommit: b818334584b5da533ccae4c0886724d1d6a2417e
+  Tags:
+  - 8.6.0-nts-alpine3.24
+  - 8.6-nts-alpine3.24
+  - 8-nts-alpine3.24
+  - nts-alpine3.24
+  - 8.6.0-nts-alpine
+  - 8.6-nts-alpine
+  - 8-nts-alpine
+  - nts-alpine
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
   Directory: 8.6/alpine3.23/cli
   File: ""
   GitCommit: 3b25f4162a9bd144d3f447d03cb8fe16c0d2c9cc
@@ -498,6 +679,10 @@ Blocks:
   - 8.6-cli-alpine3.23
   - 8-cli-alpine3.23
   - cli-alpine3.23
+  - 8.6.0-zts-alpine3.23
+  - 8.6-zts-alpine3.23
+  - 8-zts-alpine3.23
+  - zts-alpine3.23
   - 8.6.0-alpine3.23
   - 8.6-alpine3.23
   - 8-alpine3.23
@@ -559,6 +744,63 @@ Blocks:
   - 8.6-fpm-alpine3.23
   - 8-fpm-alpine3.23
   - fpm-alpine3.23
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 8.6/alpine3.23/nts
+  File: ""
+  GitCommit: b818334584b5da533ccae4c0886724d1d6a2417e
+  Tags:
+  - 8.6.0-nts-alpine3.23
+  - 8.6-nts-alpine3.23
+  - 8-nts-alpine3.23
+  - nts-alpine3.23
 - Architectures:
     amd64:
       Architecture: amd64
@@ -3973,212 +4215,6 @@ Blocks:
   Tags:
   - 8.6.0RC7-fpm-alpine3.23
   - 8.6-rc-fpm-alpine3.23
-- Architectures:
-    amd64:
-      Architecture: amd64
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm32v5:
-      Architecture: arm32v5
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm32v7:
-      Architecture: arm32v7
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm64v8:
-      Architecture: arm64v8
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    i386:
-      Architecture: i386
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    ppc64le:
-      Architecture: ppc64le
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    riscv64:
-      Architecture: riscv64
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    s390x:
-      Architecture: s390x
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-  Directory: 8.5/trixie/zts
-  File: ""
-  GitCommit: 8f7cce49542f60a52d87a852a46a734cc1de78fc
-  Tags:
-  - 8-zts-trixie
-  - zts-trixie
-  - 8-zts
-  - zts
-- Architectures:
-    amd64:
-      Architecture: amd64
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm32v7:
-      Architecture: arm32v7
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm64v8:
-      Architecture: arm64v8
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    i386:
-      Architecture: i386
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    ppc64le:
-      Architecture: ppc64le
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-  Directory: 8.5/bookworm/zts
-  File: ""
-  GitCommit: 8f7cce49542f60a52d87a852a46a734cc1de78fc
-  Tags:
-  - 8-zts-bookworm
-  - zts-bookworm
-- Architectures:
-    amd64:
-      Architecture: amd64
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm32v6:
-      Architecture: arm32v6
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm32v7:
-      Architecture: arm32v7
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm64v8:
-      Architecture: arm64v8
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    i386:
-      Architecture: i386
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    ppc64le:
-      Architecture: ppc64le
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    riscv64:
-      Architecture: riscv64
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    s390x:
-      Architecture: s390x
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-  Directory: 8.5/alpine3.24/zts
-  File: ""
-  GitCommit: 8f7cce49542f60a52d87a852a46a734cc1de78fc
-  Tags:
-  - 8-zts-alpine3.24
-  - zts-alpine3.24
-  - 8-zts-alpine
-  - zts-alpine
-- Architectures:
-    amd64:
-      Architecture: amd64
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm32v6:
-      Architecture: arm32v6
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm32v7:
-      Architecture: arm32v7
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm64v8:
-      Architecture: arm64v8
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    i386:
-      Architecture: i386
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    ppc64le:
-      Architecture: ppc64le
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    riscv64:
-      Architecture: riscv64
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    s390x:
-      Architecture: s390x
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-  Directory: 8.5/alpine3.23/zts
-  File: ""
-  GitCommit: 8f7cce49542f60a52d87a852a46a734cc1de78fc
-  Tags:
-  - 8-zts-alpine3.23
-  - zts-alpine3.23
 - Architectures:
     amd64:
       Architecture: amd64
@@ -367595,6 +367631,12 @@ KnownTags:
   8-fpm-bullseye: {}
   8-fpm-buster: {}
   8-fpm-trixie: {}
+  8-nts: {}
+  8-nts-alpine: {}
+  8-nts-alpine3.23: {}
+  8-nts-alpine3.24: {}
+  8-nts-bookworm: {}
+  8-nts-trixie: {}
   8-trixie: {}
   8-zts: {}
   8-zts-alpine: {}
@@ -371403,33 +371445,6 @@ KnownTags:
   8.2.1-zts-alpine3.17: {}
   8.2.1-zts-bullseye: {}
   8.2.1-zts-buster: {}
-  8.2.1RC1: {}
-  8.2.1RC1-alpine: {}
-  8.2.1RC1-alpine3.16: {}
-  8.2.1RC1-alpine3.17: {}
-  8.2.1RC1-apache: {}
-  8.2.1RC1-apache-bullseye: {}
-  8.2.1RC1-apache-buster: {}
-  8.2.1RC1-bullseye: {}
-  8.2.1RC1-buster: {}
-  8.2.1RC1-cli: {}
-  8.2.1RC1-cli-alpine: {}
-  8.2.1RC1-cli-alpine3.16: {}
-  8.2.1RC1-cli-alpine3.17: {}
-  8.2.1RC1-cli-bullseye: {}
-  8.2.1RC1-cli-buster: {}
-  8.2.1RC1-fpm: {}
-  8.2.1RC1-fpm-alpine: {}
-  8.2.1RC1-fpm-alpine3.16: {}
-  8.2.1RC1-fpm-alpine3.17: {}
-  8.2.1RC1-fpm-bullseye: {}
-  8.2.1RC1-fpm-buster: {}
-  8.2.1RC1-zts: {}
-  8.2.1RC1-zts-alpine: {}
-  8.2.1RC1-zts-alpine3.16: {}
-  8.2.1RC1-zts-alpine3.17: {}
-  8.2.1RC1-zts-bullseye: {}
-  8.2.1RC1-zts-buster: {}
   8.2.2: {}
   8.2.2-alpine: {}
   8.2.2-alpine3.16: {}
@@ -372392,6 +372407,33 @@ KnownTags:
   8.2.19RC1-zts-alpine3.19: {}
   8.2.19RC1-zts-bookworm: {}
   8.2.19RC1-zts-bullseye: {}
+  8.2.1RC1: {}
+  8.2.1RC1-alpine: {}
+  8.2.1RC1-alpine3.16: {}
+  8.2.1RC1-alpine3.17: {}
+  8.2.1RC1-apache: {}
+  8.2.1RC1-apache-bullseye: {}
+  8.2.1RC1-apache-buster: {}
+  8.2.1RC1-bullseye: {}
+  8.2.1RC1-buster: {}
+  8.2.1RC1-cli: {}
+  8.2.1RC1-cli-alpine: {}
+  8.2.1RC1-cli-alpine3.16: {}
+  8.2.1RC1-cli-alpine3.17: {}
+  8.2.1RC1-cli-bullseye: {}
+  8.2.1RC1-cli-buster: {}
+  8.2.1RC1-fpm: {}
+  8.2.1RC1-fpm-alpine: {}
+  8.2.1RC1-fpm-alpine3.16: {}
+  8.2.1RC1-fpm-alpine3.17: {}
+  8.2.1RC1-fpm-bullseye: {}
+  8.2.1RC1-fpm-buster: {}
+  8.2.1RC1-zts: {}
+  8.2.1RC1-zts-alpine: {}
+  8.2.1RC1-zts-alpine3.16: {}
+  8.2.1RC1-zts-alpine3.17: {}
+  8.2.1RC1-zts-bullseye: {}
+  8.2.1RC1-zts-buster: {}
   8.2.20: {}
   8.2.20-alpine: {}
   8.2.20-alpine3.19: {}
@@ -373565,6 +373607,37 @@ KnownTags:
   8.3.1-zts-alpine3.19: {}
   8.3.1-zts-bookworm: {}
   8.3.1-zts-bullseye: {}
+  8.3.1RC3: {}
+  8.3.1RC3-alpine: {}
+  8.3.1RC3-alpine3.17: {}
+  8.3.1RC3-alpine3.18: {}
+  8.3.1RC3-alpine3.19: {}
+  8.3.1RC3-apache: {}
+  8.3.1RC3-apache-bookworm: {}
+  8.3.1RC3-apache-bullseye: {}
+  8.3.1RC3-bookworm: {}
+  8.3.1RC3-bullseye: {}
+  8.3.1RC3-cli: {}
+  8.3.1RC3-cli-alpine: {}
+  8.3.1RC3-cli-alpine3.17: {}
+  8.3.1RC3-cli-alpine3.18: {}
+  8.3.1RC3-cli-alpine3.19: {}
+  8.3.1RC3-cli-bookworm: {}
+  8.3.1RC3-cli-bullseye: {}
+  8.3.1RC3-fpm: {}
+  8.3.1RC3-fpm-alpine: {}
+  8.3.1RC3-fpm-alpine3.17: {}
+  8.3.1RC3-fpm-alpine3.18: {}
+  8.3.1RC3-fpm-alpine3.19: {}
+  8.3.1RC3-fpm-bookworm: {}
+  8.3.1RC3-fpm-bullseye: {}
+  8.3.1RC3-zts: {}
+  8.3.1RC3-zts-alpine: {}
+  8.3.1RC3-zts-alpine3.17: {}
+  8.3.1RC3-zts-alpine3.18: {}
+  8.3.1RC3-zts-alpine3.19: {}
+  8.3.1RC3-zts-bookworm: {}
+  8.3.1RC3-zts-bullseye: {}
   8.3.2: {}
   8.3.2-alpine: {}
   8.3.2-alpine3.18: {}
@@ -373646,33 +373719,6 @@ KnownTags:
   8.3.3-zts-alpine3.19: {}
   8.3.3-zts-bookworm: {}
   8.3.3-zts-bullseye: {}
-  8.3.3RC1: {}
-  8.3.3RC1-alpine: {}
-  8.3.3RC1-alpine3.18: {}
-  8.3.3RC1-alpine3.19: {}
-  8.3.3RC1-apache: {}
-  8.3.3RC1-apache-bookworm: {}
-  8.3.3RC1-apache-bullseye: {}
-  8.3.3RC1-bookworm: {}
-  8.3.3RC1-bullseye: {}
-  8.3.3RC1-cli: {}
-  8.3.3RC1-cli-alpine: {}
-  8.3.3RC1-cli-alpine3.18: {}
-  8.3.3RC1-cli-alpine3.19: {}
-  8.3.3RC1-cli-bookworm: {}
-  8.3.3RC1-cli-bullseye: {}
-  8.3.3RC1-fpm: {}
-  8.3.3RC1-fpm-alpine: {}
-  8.3.3RC1-fpm-alpine3.18: {}
-  8.3.3RC1-fpm-alpine3.19: {}
-  8.3.3RC1-fpm-bookworm: {}
-  8.3.3RC1-fpm-bullseye: {}
-  8.3.3RC1-zts: {}
-  8.3.3RC1-zts-alpine: {}
-  8.3.3RC1-zts-alpine3.18: {}
-  8.3.3RC1-zts-alpine3.19: {}
-  8.3.3RC1-zts-bookworm: {}
-  8.3.3RC1-zts-bullseye: {}
   8.3.4: {}
   8.3.4-alpine: {}
   8.3.4-alpine3.18: {}
@@ -374468,37 +374514,6 @@ KnownTags:
   8.3.19-zts-alpine3.21: {}
   8.3.19-zts-bookworm: {}
   8.3.19-zts-bullseye: {}
-  8.3.1RC3: {}
-  8.3.1RC3-alpine: {}
-  8.3.1RC3-alpine3.17: {}
-  8.3.1RC3-alpine3.18: {}
-  8.3.1RC3-alpine3.19: {}
-  8.3.1RC3-apache: {}
-  8.3.1RC3-apache-bookworm: {}
-  8.3.1RC3-apache-bullseye: {}
-  8.3.1RC3-bookworm: {}
-  8.3.1RC3-bullseye: {}
-  8.3.1RC3-cli: {}
-  8.3.1RC3-cli-alpine: {}
-  8.3.1RC3-cli-alpine3.17: {}
-  8.3.1RC3-cli-alpine3.18: {}
-  8.3.1RC3-cli-alpine3.19: {}
-  8.3.1RC3-cli-bookworm: {}
-  8.3.1RC3-cli-bullseye: {}
-  8.3.1RC3-fpm: {}
-  8.3.1RC3-fpm-alpine: {}
-  8.3.1RC3-fpm-alpine3.17: {}
-  8.3.1RC3-fpm-alpine3.18: {}
-  8.3.1RC3-fpm-alpine3.19: {}
-  8.3.1RC3-fpm-bookworm: {}
-  8.3.1RC3-fpm-bullseye: {}
-  8.3.1RC3-zts: {}
-  8.3.1RC3-zts-alpine: {}
-  8.3.1RC3-zts-alpine3.17: {}
-  8.3.1RC3-zts-alpine3.18: {}
-  8.3.1RC3-zts-alpine3.19: {}
-  8.3.1RC3-zts-bookworm: {}
-  8.3.1RC3-zts-bullseye: {}
   8.3.20: {}
   8.3.20-alpine: {}
   8.3.20-alpine3.20: {}
@@ -375272,6 +375287,33 @@ KnownTags:
   8.3.37-zts-alpine3.24: {}
   8.3.37-zts-bookworm: {}
   8.3.37-zts-trixie: {}
+  8.3.3RC1: {}
+  8.3.3RC1-alpine: {}
+  8.3.3RC1-alpine3.18: {}
+  8.3.3RC1-alpine3.19: {}
+  8.3.3RC1-apache: {}
+  8.3.3RC1-apache-bookworm: {}
+  8.3.3RC1-apache-bullseye: {}
+  8.3.3RC1-bookworm: {}
+  8.3.3RC1-bullseye: {}
+  8.3.3RC1-cli: {}
+  8.3.3RC1-cli-alpine: {}
+  8.3.3RC1-cli-alpine3.18: {}
+  8.3.3RC1-cli-alpine3.19: {}
+  8.3.3RC1-cli-bookworm: {}
+  8.3.3RC1-cli-bullseye: {}
+  8.3.3RC1-fpm: {}
+  8.3.3RC1-fpm-alpine: {}
+  8.3.3RC1-fpm-alpine3.18: {}
+  8.3.3RC1-fpm-alpine3.19: {}
+  8.3.3RC1-fpm-bookworm: {}
+  8.3.3RC1-fpm-bullseye: {}
+  8.3.3RC1-zts: {}
+  8.3.3RC1-zts-alpine: {}
+  8.3.3RC1-zts-alpine3.18: {}
+  8.3.3RC1-zts-alpine3.19: {}
+  8.3.3RC1-zts-bookworm: {}
+  8.3.3RC1-zts-bullseye: {}
   "8.4": {}
   8.4-alpine: {}
   8.4-alpine3.19: {}
@@ -378255,6 +378297,12 @@ KnownTags:
   8.6-fpm-alpine3.24: {}
   8.6-fpm-bookworm: {}
   8.6-fpm-trixie: {}
+  8.6-nts: {}
+  8.6-nts-alpine: {}
+  8.6-nts-alpine3.23: {}
+  8.6-nts-alpine3.24: {}
+  8.6-nts-bookworm: {}
+  8.6-nts-trixie: {}
   8.6-rc: {}
   8.6-rc-alpine: {}
   8.6-rc-alpine3.23: {}
@@ -378283,6 +378331,12 @@ KnownTags:
   8.6-rc-zts-bookworm: {}
   8.6-rc-zts-trixie: {}
   8.6-trixie: {}
+  8.6-zts: {}
+  8.6-zts-alpine: {}
+  8.6-zts-alpine3.23: {}
+  8.6-zts-alpine3.24: {}
+  8.6-zts-bookworm: {}
+  8.6-zts-trixie: {}
   8.6.0: {}
   8.6.0-alpine: {}
   8.6.0-alpine3.23: {}
@@ -378303,7 +378357,19 @@ KnownTags:
   8.6.0-fpm-alpine3.24: {}
   8.6.0-fpm-bookworm: {}
   8.6.0-fpm-trixie: {}
+  8.6.0-nts: {}
+  8.6.0-nts-alpine: {}
+  8.6.0-nts-alpine3.23: {}
+  8.6.0-nts-alpine3.24: {}
+  8.6.0-nts-bookworm: {}
+  8.6.0-nts-trixie: {}
   8.6.0-trixie: {}
+  8.6.0-zts: {}
+  8.6.0-zts-alpine: {}
+  8.6.0-zts-alpine3.23: {}
+  8.6.0-zts-alpine3.24: {}
+  8.6.0-zts-bookworm: {}
+  8.6.0-zts-trixie: {}
   8.6.0RC2: {}
   8.6.0RC2-alpine: {}
   8.6.0RC2-alpine3.23: {}
@@ -378666,6 +378732,12 @@ KnownTags:
   fpm-trixie: {}
   jessie: {}
   latest: {}
+  nts: {}
+  nts-alpine: {}
+  nts-alpine3.23: {}
+  nts-alpine3.24: {}
+  nts-bookworm: {}
+  nts-trixie: {}
   rc: {}
   rc-alpine: {}
   rc-alpine3.6: {}

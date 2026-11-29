@@ -45,6 +45,8 @@
     "1.11.6-alpine": {},
     "1.11.7": {},
     "1.11.7-alpine": {},
+    "1.11.8": {},
+    "1.11.8-alpine": {},
     "1.3": {},
     "1.3-alpine": {},
     "1.3.0": {},
@@ -239,7 +241,7 @@
           "File": ""
         }
       },
-      "GitCommit": "f49180e6d0f4acee8c9f8672342cf4496d81b99b",
+      "GitCommit": "f782d9a9dfbb799a6fb3e0b3f013bee405f20522",
       "Directory": "chronograf/1.10",
       "File": ""
     },
@@ -249,15 +251,50 @@
         "1.10.9-alpine"
       ],
       "Architectures": null,
-      "GitCommit": "f49180e6d0f4acee8c9f8672342cf4496d81b99b",
+      "GitCommit": "f782d9a9dfbb799a6fb3e0b3f013bee405f20522",
       "Directory": "chronograf/1.10/alpine",
       "File": ""
     },
     {
       "Tags": [
         "1.11",
-        "1.11.7",
+        "1.11.8",
         "latest"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "f782d9a9dfbb799a6fb3e0b3f013bee405f20522",
+      "Directory": "chronograf/1.11",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.11-alpine",
+        "1.11.8-alpine",
+        "alpine"
+      ],
+      "Architectures": null,
+      "GitCommit": "f782d9a9dfbb799a6fb3e0b3f013bee405f20522",
+      "Directory": "chronograf/1.11/alpine",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.11.7"
       ],
       "Architectures": {
         "amd64": {
@@ -281,9 +318,7 @@
     },
     {
       "Tags": [
-        "1.11-alpine",
-        "1.11.7-alpine",
-        "alpine"
+        "1.11.7-alpine"
       ],
       "Architectures": null,
       "GitCommit": "f49180e6d0f4acee8c9f8672342cf4496d81b99b",

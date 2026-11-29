@@ -2618,6 +2618,16 @@
     "29.10.0-windowsservercore": {},
     "29.10.0-windowsservercore-ltsc2022": {},
     "29.10.0-windowsservercore-ltsc2025": {},
+    "29.10.1": {},
+    "29.10.1-alpine3.24": {},
+    "29.10.1-cli": {},
+    "29.10.1-cli-alpine3.24": {},
+    "29.10.1-dind": {},
+    "29.10.1-dind-alpine3.24": {},
+    "29.10.1-dind-rootless": {},
+    "29.10.1-windowsservercore": {},
+    "29.10.1-windowsservercore-ltsc2022": {},
+    "29.10.1-windowsservercore-ltsc2025": {},
     "29.2": {},
     "29.2-cli": {},
     "29.2-dind": {},
@@ -3051,10 +3061,209 @@
   "Blocks": [
     {
       "Tags": [
-        "29.10.0-cli",
+        "29.10.1-cli",
         "29.10-cli",
         "29-cli",
         "cli",
+        "29.10.1-cli-alpine3.24"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v6": {
+          "Architecture": "arm32v6",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "s390x": {
+          "Architecture": "s390x",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "5582709f55958f4485de248399d2a4b6129450ea",
+      "Directory": "29/cli",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "29.10.1-dind",
+        "29.10-dind",
+        "29-dind",
+        "dind",
+        "29.10.1-dind-alpine3.24",
+        "29.10.1",
+        "29.10",
+        "29",
+        "latest",
+        "29.10.1-alpine3.24"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v6": {
+          "Architecture": "arm32v6",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "s390x": {
+          "Architecture": "s390x",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "5582709f55958f4485de248399d2a4b6129450ea",
+      "Directory": "29/dind",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "29.10.1-dind-rootless",
+        "29.10-dind-rootless",
+        "29-dind-rootless",
+        "dind-rootless"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "5582709f55958f4485de248399d2a4b6129450ea",
+      "Directory": "29/dind-rootless",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "29.10.1-windowsservercore-ltsc2025",
+        "29.10-windowsservercore-ltsc2025",
+        "29-windowsservercore-ltsc2025",
+        "windowsservercore-ltsc2025",
+        "29.10.1-windowsservercore",
+        "29.10-windowsservercore",
+        "29-windowsservercore",
+        "windowsservercore"
+      ],
+      "Architectures": {
+        "windows-amd64": {
+          "Architecture": "windows-amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "5582709f55958f4485de248399d2a4b6129450ea",
+      "Directory": "29/windows/windowsservercore-ltsc2025",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "29.10.1-windowsservercore-ltsc2022",
+        "29.10-windowsservercore-ltsc2022",
+        "29-windowsservercore-ltsc2022",
+        "windowsservercore-ltsc2022"
+      ],
+      "Architectures": {
+        "windows-amd64": {
+          "Architecture": "windows-amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "5582709f55958f4485de248399d2a4b6129450ea",
+      "Directory": "29/windows/windowsservercore-ltsc2022",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "29.10.0-cli",
         "29.10.0-cli-alpine3.24"
       ],
       "Architectures": {
@@ -3108,14 +3317,8 @@
     {
       "Tags": [
         "29.10.0-dind",
-        "29.10-dind",
-        "29-dind",
-        "dind",
         "29.10.0-dind-alpine3.24",
         "29.10.0",
-        "29.10",
-        "29",
-        "latest",
         "29.10.0-alpine3.24"
       ],
       "Architectures": {
@@ -3168,10 +3371,7 @@
     },
     {
       "Tags": [
-        "29.10.0-dind-rootless",
-        "29.10-dind-rootless",
-        "29-dind-rootless",
-        "dind-rootless"
+        "29.10.0-dind-rootless"
       ],
       "Architectures": {
         "amd64": {
@@ -3196,13 +3396,7 @@
     {
       "Tags": [
         "29.10.0-windowsservercore-ltsc2025",
-        "29.10-windowsservercore-ltsc2025",
-        "29-windowsservercore-ltsc2025",
-        "windowsservercore-ltsc2025",
-        "29.10.0-windowsservercore",
-        "29.10-windowsservercore",
-        "29-windowsservercore",
-        "windowsservercore"
+        "29.10.0-windowsservercore"
       ],
       "Architectures": {
         "windows-amd64": {
@@ -3219,10 +3413,7 @@
     },
     {
       "Tags": [
-        "29.10.0-windowsservercore-ltsc2022",
-        "29.10-windowsservercore-ltsc2022",
-        "29-windowsservercore-ltsc2022",
-        "windowsservercore-ltsc2022"
+        "29.10.0-windowsservercore-ltsc2022"
       ],
       "Architectures": {
         "windows-amd64": {
