@@ -50,13 +50,13 @@ Blocks:
       GitFetch: ""
   Directory: 1/debian
   File: ""
-  GitCommit: 53ac0ecb0bf88b471a0110f8996ce791baf1a667
+  GitCommit: f6c584ce6744cc0635f023db75c92cfc780b9fb5
   Tags:
-  - 1.6.45
+  - 1.6.46
   - "1.6"
   - "1"
   - latest
-  - 1.6.45-trixie
+  - 1.6.46-trixie
   - 1.6-trixie
   - 1-trixie
   - trixie
@@ -111,12 +111,125 @@ Blocks:
       GitFetch: ""
   Directory: 1/alpine
   File: ""
-  GitCommit: 53ac0ecb0bf88b471a0110f8996ce791baf1a667
+  GitCommit: 84294c706e389b0d75b486f051e68046b844adbb
   Tags:
-  - 1.6.45-alpine
+  - 1.6.46-alpine
   - 1.6-alpine
   - 1-alpine
   - alpine
+  - 1.6.46-alpine3.25
+  - 1.6-alpine3.25
+  - 1-alpine3.25
+  - alpine3.25
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v5:
+      Architecture: arm32v5
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 1/debian
+  File: ""
+  GitCommit: 53ac0ecb0bf88b471a0110f8996ce791baf1a667
+  Tags:
+  - 1.6.45
+  - 1.6.45-trixie
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 1/alpine
+  File: ""
+  GitCommit: 53ac0ecb0bf88b471a0110f8996ce791baf1a667
+  Tags:
+  - 1.6.45-alpine
   - 1.6.45-alpine3.24
   - 1.6-alpine3.24
   - 1-alpine3.24
@@ -7255,6 +7368,7 @@ KnownTags:
   1-alpine3.22: {}
   1-alpine3.23: {}
   1-alpine3.24: {}
+  1-alpine3.25: {}
   1-bookworm: {}
   1-bullseye: {}
   1-buster: {}
@@ -7348,6 +7462,7 @@ KnownTags:
   1.6-alpine3.22: {}
   1.6-alpine3.23: {}
   1.6-alpine3.24: {}
+  1.6-alpine3.25: {}
   1.6-bookworm: {}
   1.6-bullseye: {}
   1.6-buster: {}
@@ -7526,6 +7641,10 @@ KnownTags:
   1.6.45-alpine: {}
   1.6.45-alpine3.24: {}
   1.6.45-trixie: {}
+  1.6.46: {}
+  1.6.46-alpine: {}
+  1.6.46-alpine3.25: {}
+  1.6.46-trixie: {}
   alpine: {}
   alpine3.13: {}
   alpine3.14: {}
@@ -7539,6 +7658,7 @@ KnownTags:
   alpine3.22: {}
   alpine3.23: {}
   alpine3.24: {}
+  alpine3.25: {}
   bookworm: {}
   bullseye: {}
   buster: {}

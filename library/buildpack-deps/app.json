@@ -65,6 +65,9 @@
     "26.10": {},
     "26.10-curl": {},
     "26.10-scm": {},
+    "27.04": {},
+    "27.04-curl": {},
+    "27.04-scm": {},
     "artful": {},
     "artful-curl": {},
     "artful-scm": {},
@@ -158,6 +161,9 @@
     "stretch": {},
     "stretch-curl": {},
     "stretch-scm": {},
+    "tenacious": {},
+    "tenacious-curl": {},
+    "tenacious-scm": {},
     "testing": {},
     "testing-curl": {},
     "testing-scm": {},
@@ -321,7 +327,7 @@
           "File": ""
         }
       },
-      "GitCommit": "d0ecd4b7313e9bc6b00d9a4fe62ad5787bc197ae",
+      "GitCommit": "5b1345eb26cb329b18b37ccd860f567f6eb9fa54",
       "Directory": "debian/bookworm",
       "File": ""
     },
@@ -501,7 +507,7 @@
           "File": ""
         }
       },
-      "GitCommit": "6fbd1fd6aa17031b10f11a97c31b9da1ac09db76",
+      "GitCommit": "5b1345eb26cb329b18b37ccd860f567f6eb9fa54",
       "Directory": "debian/forky",
       "File": ""
     },
@@ -681,7 +687,7 @@
           "File": ""
         }
       },
-      "GitCommit": "2b3a8b7d1f8875865034be3bab98ddd737e37d5e",
+      "GitCommit": "5b1345eb26cb329b18b37ccd860f567f6eb9fa54",
       "Directory": "debian/sid",
       "File": ""
     },
@@ -885,7 +891,7 @@
           "File": ""
         }
       },
-      "GitCommit": "1f4fe499c668d9a2e1578aa8db4f0b2d14482cf5",
+      "GitCommit": "5b1345eb26cb329b18b37ccd860f567f6eb9fa54",
       "Directory": "debian/trixie",
       "File": ""
     },
@@ -1044,7 +1050,7 @@
           "File": ""
         }
       },
-      "GitCommit": "d0ecd4b7313e9bc6b00d9a4fe62ad5787bc197ae",
+      "GitCommit": "5b1345eb26cb329b18b37ccd860f567f6eb9fa54",
       "Directory": "ubuntu/jammy",
       "File": ""
     },
@@ -1203,7 +1209,7 @@
           "File": ""
         }
       },
-      "GitCommit": "60dc5f9555c521de086b2f5770514faf69ee2cc4",
+      "GitCommit": "5b1345eb26cb329b18b37ccd860f567f6eb9fa54",
       "Directory": "ubuntu/noble",
       "File": ""
     },
@@ -1341,7 +1347,7 @@
           "File": ""
         }
       },
-      "GitCommit": "8330ca1d2319b779c8b7a8aa64bb40dbe568e1e2",
+      "GitCommit": "5b1345eb26cb329b18b37ccd860f567f6eb9fa54",
       "Directory": "ubuntu/resolute",
       "File": ""
     },
@@ -1479,8 +1485,146 @@
           "File": ""
         }
       },
-      "GitCommit": "5ae2506d6a74c9814762adc724c8a84564a0b2ca",
+      "GitCommit": "5b1345eb26cb329b18b37ccd860f567f6eb9fa54",
       "Directory": "ubuntu/stonking",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "tenacious-curl",
+        "27.04-curl"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "s390x": {
+          "Architecture": "s390x",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "db70a774dee07fa549731e3ebc5037af7c94e1dd",
+      "Directory": "ubuntu/tenacious/curl",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "tenacious-scm",
+        "27.04-scm"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "s390x": {
+          "Architecture": "s390x",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "db70a774dee07fa549731e3ebc5037af7c94e1dd",
+      "Directory": "ubuntu/tenacious/scm",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "tenacious",
+        "27.04"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "s390x": {
+          "Architecture": "s390x",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "db70a774dee07fa549731e3ebc5037af7c94e1dd",
+      "Directory": "ubuntu/tenacious",
       "File": ""
     },
     {

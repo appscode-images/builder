@@ -48,88 +48,88 @@ Blocks:
       Architecture: amd64
       Directory: ""
       File: ""
-      GitCommit: 3160ed726dafb8da2af14f4a2b3420c9e9886fb6
-      GitFetch: refs/tags/dist-noble-amd64-20261110.1-3160ed72
+      GitCommit: 0816ddea57d8625393c41dbcb72a88bd8531c752
+      GitFetch: refs/tags/dist-noble-amd64-20261120.1-0816ddea
     arm32v7:
       Architecture: arm32v7
       Directory: ""
       File: ""
-      GitCommit: 193337a9685967901dcd56c1cb6adc5008be64e2
-      GitFetch: refs/tags/dist-noble-arm32v7-20261110.1-193337a9
+      GitCommit: 1960b51849e3249d57c0e473b87e7bca89a4c9b6
+      GitFetch: refs/tags/dist-noble-arm32v7-20261120.1-1960b518
     arm64v8:
       Architecture: arm64v8
       Directory: ""
       File: ""
-      GitCommit: 8148a413091e7a91a2eaace1b6d7a891f4b59f08
-      GitFetch: refs/tags/dist-noble-arm64v8-20261110.1-8148a413
+      GitCommit: 8a8259e575a689135f6a298f54c5dafb9dc74a41
+      GitFetch: refs/tags/dist-noble-arm64v8-20261120.1-8a8259e5
     ppc64le:
       Architecture: ppc64le
       Directory: ""
       File: ""
-      GitCommit: e672a9529a33a515e620eeafa666ccc6331e1247
-      GitFetch: refs/tags/dist-noble-ppc64le-20261110.1-e672a952
+      GitCommit: 430404410cf9030a872f45cff3f2fbcdaaae433c
+      GitFetch: refs/tags/dist-noble-ppc64le-20261120.1-43040441
     riscv64:
       Architecture: riscv64
       Directory: ""
       File: ""
-      GitCommit: a9f0646726017e33737268879bd167538f9c3961
-      GitFetch: refs/tags/dist-noble-riscv64-20261110.1-a9f06467
+      GitCommit: d388b6fe33fd596b37ca2c246d3e2dadd0853e29
+      GitFetch: refs/tags/dist-noble-riscv64-20261120.1-d388b6fe
     s390x:
       Architecture: s390x
       Directory: ""
       File: ""
-      GitCommit: 7fe90c09eb6ffb560a92b10510341929c801600b
-      GitFetch: refs/tags/dist-noble-s390x-20261110.1-7fe90c09
+      GitCommit: ad66ce3166ad751a198cda57cfc27437304a7363
+      GitFetch: refs/tags/dist-noble-s390x-20261120.1-ad66ce31
   Directory: oci
   File: ""
   GitCommit: fa42be9027eccb928a1f0f43d95ffd9a45d36737
   Tags:
   - "24.04"
-  - noble-20261110.1
+  - noble-20261120.1
   - noble
 - Architectures:
     amd64:
       Architecture: amd64
       Directory: ""
       File: ""
-      GitCommit: 953a97207f60cb0bca021a65d0417b7256f243af
-      GitFetch: refs/tags/dist-resolute-amd64-20261105.1-953a9720
+      GitCommit: bab010eecf6392c905f5336285a328432c7f051d
+      GitFetch: refs/tags/dist-resolute-amd64-20261123-bab010ee
     arm32v7:
       Architecture: arm32v7
       Directory: ""
       File: ""
-      GitCommit: 698472e84baa1761b2a92fc0ef5ffe44b2e1fd47
-      GitFetch: refs/tags/dist-resolute-arm32v7-20261105.1-698472e8
+      GitCommit: a4cf63193c7862152563d01edf177f9ad10cf2df
+      GitFetch: refs/tags/dist-resolute-arm32v7-20261123-a4cf6319
     arm64v8:
       Architecture: arm64v8
       Directory: ""
       File: ""
-      GitCommit: abb9c4e308739be835fa5fcc744c9a93561e5f93
-      GitFetch: refs/tags/dist-resolute-arm64v8-20261105.1-abb9c4e3
+      GitCommit: 1bff242f670de398fbf542b1b3758d3e13da4a97
+      GitFetch: refs/tags/dist-resolute-arm64v8-20261123-1bff242f
     ppc64le:
       Architecture: ppc64le
       Directory: ""
       File: ""
-      GitCommit: ba8605e151de1f5ce252571f87d3723ae263d2e0
-      GitFetch: refs/tags/dist-resolute-ppc64le-20261105.1-ba8605e1
+      GitCommit: 9b8aaea57d34c5cf908af008780d3acbc8bfff70
+      GitFetch: refs/tags/dist-resolute-ppc64le-20261123-9b8aaea5
     riscv64:
       Architecture: riscv64
       Directory: ""
       File: ""
-      GitCommit: 465a670197b178697c6a6bd08792fb568c5d6828
-      GitFetch: refs/tags/dist-resolute-riscv64-20261105.1-465a6701
+      GitCommit: 3f463238c6c9d6d2a77565c0ef026082fbd7d1b2
+      GitFetch: refs/tags/dist-resolute-riscv64-20261123-3f463238
     s390x:
       Architecture: s390x
       Directory: ""
       File: ""
-      GitCommit: 3d342f13e7912f02cf2f560e7200c34853923f25
-      GitFetch: refs/tags/dist-resolute-s390x-20261105.1-3d342f13
+      GitCommit: df768783656f7992cb207897a5d1caf96232de95
+      GitFetch: refs/tags/dist-resolute-s390x-20261123-df768783
   Directory: oci
   File: ""
   GitCommit: fa42be9027eccb928a1f0f43d95ffd9a45d36737
   Tags:
   - "26.04"
-  - resolute-20261105.1
+  - resolute-20261123
   - resolute
   - latest
 - Architectures:
@@ -177,6 +177,135 @@ Blocks:
   - stonking-20261117.1
   - stonking
   - rolling
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: 6685d19a0606f4cf14b7728cc446f29130df518b
+      GitFetch: refs/tags/dist-tenacious-amd64-20261129.1-6685d19a
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: f80d4b09ddf514cbbf43d584cac98376eb343026
+      GitFetch: refs/tags/dist-tenacious-arm32v7-20261129.1-f80d4b09
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ce7b7a8a3ea2fb2c5d0cea7eb77ee336e81aeb03
+      GitFetch: refs/tags/dist-tenacious-arm64v8-20261129.1-ce7b7a8a
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: 60e31c614f005ccc37150d8701441c9b477bdad3
+      GitFetch: refs/tags/dist-tenacious-ppc64le-20261129.1-60e31c61
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: 6cfe652831e6df4737f40b77234b41714ac66f5a
+      GitFetch: refs/tags/dist-tenacious-riscv64-20261129.1-6cfe6528
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: 3ee05e9733cf096176e1313c7d3b26ffaec247bf
+      GitFetch: refs/tags/dist-tenacious-s390x-20261129.1-3ee05e97
+  Directory: oci
+  File: ""
+  GitCommit: fa42be9027eccb928a1f0f43d95ffd9a45d36737
+  Tags:
+  - "27.04"
+  - tenacious-20261129.1
+  - tenacious
+  - devel
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: 3160ed726dafb8da2af14f4a2b3420c9e9886fb6
+      GitFetch: refs/tags/dist-noble-amd64-20261110.1-3160ed72
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: 193337a9685967901dcd56c1cb6adc5008be64e2
+      GitFetch: refs/tags/dist-noble-arm32v7-20261110.1-193337a9
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: 8148a413091e7a91a2eaace1b6d7a891f4b59f08
+      GitFetch: refs/tags/dist-noble-arm64v8-20261110.1-8148a413
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: e672a9529a33a515e620eeafa666ccc6331e1247
+      GitFetch: refs/tags/dist-noble-ppc64le-20261110.1-e672a952
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: a9f0646726017e33737268879bd167538f9c3961
+      GitFetch: refs/tags/dist-noble-riscv64-20261110.1-a9f06467
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: 7fe90c09eb6ffb560a92b10510341929c801600b
+      GitFetch: refs/tags/dist-noble-s390x-20261110.1-7fe90c09
+  Directory: oci
+  File: ""
+  GitCommit: fa42be9027eccb928a1f0f43d95ffd9a45d36737
+  Tags:
+  - noble-20261110.1
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: 953a97207f60cb0bca021a65d0417b7256f243af
+      GitFetch: refs/tags/dist-resolute-amd64-20261105.1-953a9720
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: 698472e84baa1761b2a92fc0ef5ffe44b2e1fd47
+      GitFetch: refs/tags/dist-resolute-arm32v7-20261105.1-698472e8
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: abb9c4e308739be835fa5fcc744c9a93561e5f93
+      GitFetch: refs/tags/dist-resolute-arm64v8-20261105.1-abb9c4e3
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ba8605e151de1f5ce252571f87d3723ae263d2e0
+      GitFetch: refs/tags/dist-resolute-ppc64le-20261105.1-ba8605e1
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: 465a670197b178697c6a6bd08792fb568c5d6828
+      GitFetch: refs/tags/dist-resolute-riscv64-20261105.1-465a6701
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: 3d342f13e7912f02cf2f560e7200c34853923f25
+      GitFetch: refs/tags/dist-resolute-s390x-20261105.1-3d342f13
+  Directory: oci
+  File: ""
+  GitCommit: fa42be9027eccb928a1f0f43d95ffd9a45d36737
+  Tags:
+  - resolute-20261105.1
 - Architectures:
     amd64:
       Architecture: amd64
@@ -807,7 +936,6 @@ Blocks:
   GitCommit: fa42be9027eccb928a1f0f43d95ffd9a45d36737
   Tags:
   - stonking-20260913.1
-  - devel
 - Architectures:
     amd64:
       Architecture: amd64
@@ -21936,6 +22064,7 @@ KnownTags:
   "25.10": {}
   "26.04": {}
   "26.10": {}
+  "27.04": {}
   artful: {}
   artful-20170511.1: {}
   artful-20170601: {}
@@ -22343,6 +22472,7 @@ KnownTags:
   noble-20261024.1: {}
   noble-20261110: {}
   noble-20261110.1: {}
+  noble-20261120.1: {}
   oracular: {}
   oracular-20240527: {}
   oracular-20240617: {}
@@ -22410,6 +22540,7 @@ KnownTags:
   resolute-20261006: {}
   resolute-20261024.1: {}
   resolute-20261105.1: {}
+  resolute-20261123: {}
   rolling: {}
   stonking: {}
   stonking-20260612: {}
@@ -22421,6 +22552,8 @@ KnownTags:
   stonking-20261023.1: {}
   stonking-20261105.1: {}
   stonking-20261117.1: {}
+  tenacious: {}
+  tenacious-20261129.1: {}
   trusty: {}
   trusty-20160624: {}
   trusty-20160711: {}

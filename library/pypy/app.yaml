@@ -20,14 +20,14 @@ Blocks:
       GitFetch: ""
   Directory: 3.12/trixie
   File: ""
-  GitCommit: a8c25253a7688f493c9639f4a6f97751d894f8df
+  GitCommit: 15793f8d34c711ee7173fd7a157c4ceed484cc21
   Tags:
-  - 3.12-8.0.1-trixie
-  - 3.12-8.0-trixie
+  - 3.12-8.1.1-trixie
+  - 3.12-8.1-trixie
   - 3.12-8-trixie
   - 3.12-trixie
-  - 3.12-8.0.1
-  - 3.12-8.0
+  - 3.12-8.1.1
+  - 3.12-8.1
   - 3.12-8
   - "3.12"
 - Architectures:
@@ -51,14 +51,14 @@ Blocks:
       GitFetch: ""
   Directory: 3.12/slim-trixie
   File: ""
-  GitCommit: a8c25253a7688f493c9639f4a6f97751d894f8df
+  GitCommit: 15793f8d34c711ee7173fd7a157c4ceed484cc21
   Tags:
-  - 3.12-8.0.1-slim
-  - 3.12-8.0-slim
+  - 3.12-8.1.1-slim
+  - 3.12-8.1-slim
   - 3.12-8-slim
   - 3.12-slim
-  - 3.12-8.0.1-slim-trixie
-  - 3.12-8.0-slim-trixie
+  - 3.12-8.1.1-slim-trixie
+  - 3.12-8.1-slim-trixie
   - 3.12-8-slim-trixie
   - 3.12-slim-trixie
 - Architectures:
@@ -82,10 +82,10 @@ Blocks:
       GitFetch: ""
   Directory: 3.12/bookworm
   File: ""
-  GitCommit: a8c25253a7688f493c9639f4a6f97751d894f8df
+  GitCommit: 15793f8d34c711ee7173fd7a157c4ceed484cc21
   Tags:
-  - 3.12-8.0.1-bookworm
-  - 3.12-8.0-bookworm
+  - 3.12-8.1.1-bookworm
+  - 3.12-8.1-bookworm
   - 3.12-8-bookworm
   - 3.12-bookworm
 - Architectures:
@@ -109,10 +109,10 @@ Blocks:
       GitFetch: ""
   Directory: 3.12/slim-bookworm
   File: ""
-  GitCommit: a8c25253a7688f493c9639f4a6f97751d894f8df
+  GitCommit: 15793f8d34c711ee7173fd7a157c4ceed484cc21
   Tags:
-  - 3.12-8.0.1-slim-bookworm
-  - 3.12-8.0-slim-bookworm
+  - 3.12-8.1.1-slim-bookworm
+  - 3.12-8.1-slim-bookworm
   - 3.12-8-slim-bookworm
   - 3.12-slim-bookworm
 - Architectures:
@@ -124,14 +124,14 @@ Blocks:
       GitFetch: ""
   Directory: 3.12/windows/windowsservercore-ltsc2025
   File: ""
-  GitCommit: a8c25253a7688f493c9639f4a6f97751d894f8df
+  GitCommit: 15793f8d34c711ee7173fd7a157c4ceed484cc21
   Tags:
-  - 3.12-8.0.1-windowsservercore-ltsc2025
-  - 3.12-8.0-windowsservercore-ltsc2025
+  - 3.12-8.1.1-windowsservercore-ltsc2025
+  - 3.12-8.1-windowsservercore-ltsc2025
   - 3.12-8-windowsservercore-ltsc2025
   - 3.12-windowsservercore-ltsc2025
-  - 3.12-8.0.1-windowsservercore
-  - 3.12-8.0-windowsservercore
+  - 3.12-8.1.1-windowsservercore
+  - 3.12-8.1-windowsservercore
   - 3.12-8-windowsservercore
   - 3.12-windowsservercore
 - Architectures:
@@ -143,10 +143,10 @@ Blocks:
       GitFetch: ""
   Directory: 3.12/windows/windowsservercore-ltsc2022
   File: ""
-  GitCommit: a8c25253a7688f493c9639f4a6f97751d894f8df
+  GitCommit: 15793f8d34c711ee7173fd7a157c4ceed484cc21
   Tags:
-  - 3.12-8.0.1-windowsservercore-ltsc2022
-  - 3.12-8.0-windowsservercore-ltsc2022
+  - 3.12-8.1.1-windowsservercore-ltsc2022
+  - 3.12-8.1-windowsservercore-ltsc2022
   - 3.12-8-windowsservercore-ltsc2022
   - 3.12-windowsservercore-ltsc2022
 - Architectures:
@@ -365,24 +365,334 @@ Blocks:
       GitFetch: ""
   Directory: 2.7/trixie
   File: ""
+  GitCommit: 13f6fec561cf25dd60a40c385234a070f31949d7
+  Tags:
+  - 2.7-8.1.1-trixie
+  - 2.7-8.1-trixie
+  - 2.7-8-trixie
+  - 2.7-trixie
+  - 2-8.1.1-trixie
+  - 2-8.1-trixie
+  - 2-8-trixie
+  - 2-trixie
+  - 2.7-8.1.1
+  - 2.7-8.1
+  - 2.7-8
+  - "2.7"
+  - 2-8.1.1
+  - 2-8.1
+  - 2-8
+  - "2"
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 2.7/slim-trixie
+  File: ""
+  GitCommit: 13f6fec561cf25dd60a40c385234a070f31949d7
+  Tags:
+  - 2.7-8.1.1-slim
+  - 2.7-8.1-slim
+  - 2.7-8-slim
+  - 2.7-slim
+  - 2-8.1.1-slim
+  - 2-8.1-slim
+  - 2-8-slim
+  - 2-slim
+  - 2.7-8.1.1-slim-trixie
+  - 2.7-8.1-slim-trixie
+  - 2.7-8-slim-trixie
+  - 2.7-slim-trixie
+  - 2-8.1.1-slim-trixie
+  - 2-8.1-slim-trixie
+  - 2-8-slim-trixie
+  - 2-slim-trixie
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 2.7/bookworm
+  File: ""
+  GitCommit: 13f6fec561cf25dd60a40c385234a070f31949d7
+  Tags:
+  - 2.7-8.1.1-bookworm
+  - 2.7-8.1-bookworm
+  - 2.7-8-bookworm
+  - 2.7-bookworm
+  - 2-8.1.1-bookworm
+  - 2-8.1-bookworm
+  - 2-8-bookworm
+  - 2-bookworm
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 2.7/slim-bookworm
+  File: ""
+  GitCommit: 13f6fec561cf25dd60a40c385234a070f31949d7
+  Tags:
+  - 2.7-8.1.1-slim-bookworm
+  - 2.7-8.1-slim-bookworm
+  - 2.7-8-slim-bookworm
+  - 2.7-slim-bookworm
+  - 2-8.1.1-slim-bookworm
+  - 2-8.1-slim-bookworm
+  - 2-8-slim-bookworm
+  - 2-slim-bookworm
+- Architectures:
+    windows-amd64:
+      Architecture: windows-amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 2.7/windows/windowsservercore-ltsc2025
+  File: ""
+  GitCommit: 13f6fec561cf25dd60a40c385234a070f31949d7
+  Tags:
+  - 2.7-8.1.1-windowsservercore-ltsc2025
+  - 2.7-8.1-windowsservercore-ltsc2025
+  - 2.7-8-windowsservercore-ltsc2025
+  - 2.7-windowsservercore-ltsc2025
+  - 2-8.1.1-windowsservercore-ltsc2025
+  - 2-8.1-windowsservercore-ltsc2025
+  - 2-8-windowsservercore-ltsc2025
+  - 2-windowsservercore-ltsc2025
+  - 2.7-8.1.1-windowsservercore
+  - 2.7-8.1-windowsservercore
+  - 2.7-8-windowsservercore
+  - 2.7-windowsservercore
+  - 2-8.1.1-windowsservercore
+  - 2-8.1-windowsservercore
+  - 2-8-windowsservercore
+  - 2-windowsservercore
+- Architectures:
+    windows-amd64:
+      Architecture: windows-amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 2.7/windows/windowsservercore-ltsc2022
+  File: ""
+  GitCommit: 13f6fec561cf25dd60a40c385234a070f31949d7
+  Tags:
+  - 2.7-8.1.1-windowsservercore-ltsc2022
+  - 2.7-8.1-windowsservercore-ltsc2022
+  - 2.7-8-windowsservercore-ltsc2022
+  - 2.7-windowsservercore-ltsc2022
+  - 2-8.1.1-windowsservercore-ltsc2022
+  - 2-8.1-windowsservercore-ltsc2022
+  - 2-8-windowsservercore-ltsc2022
+  - 2-windowsservercore-ltsc2022
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 3.12/trixie
+  File: ""
+  GitCommit: a8c25253a7688f493c9639f4a6f97751d894f8df
+  Tags:
+  - 3.12-8.0.1-trixie
+  - 3.12-8.0-trixie
+  - 3.12-8.0.1
+  - 3.12-8.0
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 3.12/slim-trixie
+  File: ""
+  GitCommit: a8c25253a7688f493c9639f4a6f97751d894f8df
+  Tags:
+  - 3.12-8.0.1-slim
+  - 3.12-8.0-slim
+  - 3.12-8.0.1-slim-trixie
+  - 3.12-8.0-slim-trixie
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 3.12/bookworm
+  File: ""
+  GitCommit: a8c25253a7688f493c9639f4a6f97751d894f8df
+  Tags:
+  - 3.12-8.0.1-bookworm
+  - 3.12-8.0-bookworm
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 3.12/slim-bookworm
+  File: ""
+  GitCommit: a8c25253a7688f493c9639f4a6f97751d894f8df
+  Tags:
+  - 3.12-8.0.1-slim-bookworm
+  - 3.12-8.0-slim-bookworm
+- Architectures:
+    windows-amd64:
+      Architecture: windows-amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 3.12/windows/windowsservercore-ltsc2025
+  File: ""
+  GitCommit: a8c25253a7688f493c9639f4a6f97751d894f8df
+  Tags:
+  - 3.12-8.0.1-windowsservercore-ltsc2025
+  - 3.12-8.0-windowsservercore-ltsc2025
+  - 3.12-8.0.1-windowsservercore
+  - 3.12-8.0-windowsservercore
+- Architectures:
+    windows-amd64:
+      Architecture: windows-amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 3.12/windows/windowsservercore-ltsc2022
+  File: ""
+  GitCommit: a8c25253a7688f493c9639f4a6f97751d894f8df
+  Tags:
+  - 3.12-8.0.1-windowsservercore-ltsc2022
+  - 3.12-8.0-windowsservercore-ltsc2022
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 2.7/trixie
+  File: ""
   GitCommit: 9555756abf0b5c5d412fcbc4e11f0f33c3f8f44c
   Tags:
   - 2.7-8.0.1-trixie
   - 2.7-8.0-trixie
-  - 2.7-8-trixie
-  - 2.7-trixie
   - 2-8.0.1-trixie
   - 2-8.0-trixie
-  - 2-8-trixie
-  - 2-trixie
   - 2.7-8.0.1
   - 2.7-8.0
-  - 2.7-8
-  - "2.7"
   - 2-8.0.1
   - 2-8.0
-  - 2-8
-  - "2"
 - Architectures:
     amd64:
       Architecture: amd64
@@ -408,20 +718,12 @@ Blocks:
   Tags:
   - 2.7-8.0.1-slim
   - 2.7-8.0-slim
-  - 2.7-8-slim
-  - 2.7-slim
   - 2-8.0.1-slim
   - 2-8.0-slim
-  - 2-8-slim
-  - 2-slim
   - 2.7-8.0.1-slim-trixie
   - 2.7-8.0-slim-trixie
-  - 2.7-8-slim-trixie
-  - 2.7-slim-trixie
   - 2-8.0.1-slim-trixie
   - 2-8.0-slim-trixie
-  - 2-8-slim-trixie
-  - 2-slim-trixie
 - Architectures:
     amd64:
       Architecture: amd64
@@ -447,12 +749,8 @@ Blocks:
   Tags:
   - 2.7-8.0.1-bookworm
   - 2.7-8.0-bookworm
-  - 2.7-8-bookworm
-  - 2.7-bookworm
   - 2-8.0.1-bookworm
   - 2-8.0-bookworm
-  - 2-8-bookworm
-  - 2-bookworm
 - Architectures:
     amd64:
       Architecture: amd64
@@ -478,12 +776,8 @@ Blocks:
   Tags:
   - 2.7-8.0.1-slim-bookworm
   - 2.7-8.0-slim-bookworm
-  - 2.7-8-slim-bookworm
-  - 2.7-slim-bookworm
   - 2-8.0.1-slim-bookworm
   - 2-8.0-slim-bookworm
-  - 2-8-slim-bookworm
-  - 2-slim-bookworm
 - Architectures:
     windows-amd64:
       Architecture: windows-amd64
@@ -497,20 +791,12 @@ Blocks:
   Tags:
   - 2.7-8.0.1-windowsservercore-ltsc2025
   - 2.7-8.0-windowsservercore-ltsc2025
-  - 2.7-8-windowsservercore-ltsc2025
-  - 2.7-windowsservercore-ltsc2025
   - 2-8.0.1-windowsservercore-ltsc2025
   - 2-8.0-windowsservercore-ltsc2025
-  - 2-8-windowsservercore-ltsc2025
-  - 2-windowsservercore-ltsc2025
   - 2.7-8.0.1-windowsservercore
   - 2.7-8.0-windowsservercore
-  - 2.7-8-windowsservercore
-  - 2.7-windowsservercore
   - 2-8.0.1-windowsservercore
   - 2-8.0-windowsservercore
-  - 2-8-windowsservercore
-  - 2-windowsservercore
 - Architectures:
     windows-amd64:
       Architecture: windows-amd64
@@ -524,12 +810,8 @@ Blocks:
   Tags:
   - 2.7-8.0.1-windowsservercore-ltsc2022
   - 2.7-8.0-windowsservercore-ltsc2022
-  - 2.7-8-windowsservercore-ltsc2022
-  - 2.7-windowsservercore-ltsc2022
   - 2-8.0.1-windowsservercore-ltsc2022
   - 2-8.0-windowsservercore-ltsc2022
-  - 2-8-windowsservercore-ltsc2022
-  - 2-windowsservercore-ltsc2022
 - Architectures:
     amd64:
       Architecture: amd64
@@ -10780,6 +11062,24 @@ KnownTags:
   2-8.0.1-windowsservercore: {}
   2-8.0.1-windowsservercore-ltsc2022: {}
   2-8.0.1-windowsservercore-ltsc2025: {}
+  2-8.1: {}
+  2-8.1-bookworm: {}
+  2-8.1-slim: {}
+  2-8.1-slim-bookworm: {}
+  2-8.1-slim-trixie: {}
+  2-8.1-trixie: {}
+  2-8.1-windowsservercore: {}
+  2-8.1-windowsservercore-ltsc2022: {}
+  2-8.1-windowsservercore-ltsc2025: {}
+  2-8.1.1: {}
+  2-8.1.1-bookworm: {}
+  2-8.1.1-slim: {}
+  2-8.1.1-slim-bookworm: {}
+  2-8.1.1-slim-trixie: {}
+  2-8.1.1-trixie: {}
+  2-8.1.1-windowsservercore: {}
+  2-8.1.1-windowsservercore-ltsc2022: {}
+  2-8.1.1-windowsservercore-ltsc2025: {}
   2-bookworm: {}
   2-bullseye: {}
   2-buster: {}
@@ -11086,6 +11386,24 @@ KnownTags:
   2.7-8.0.1-windowsservercore: {}
   2.7-8.0.1-windowsservercore-ltsc2022: {}
   2.7-8.0.1-windowsservercore-ltsc2025: {}
+  2.7-8.1: {}
+  2.7-8.1-bookworm: {}
+  2.7-8.1-slim: {}
+  2.7-8.1-slim-bookworm: {}
+  2.7-8.1-slim-trixie: {}
+  2.7-8.1-trixie: {}
+  2.7-8.1-windowsservercore: {}
+  2.7-8.1-windowsservercore-ltsc2022: {}
+  2.7-8.1-windowsservercore-ltsc2025: {}
+  2.7-8.1.1: {}
+  2.7-8.1.1-bookworm: {}
+  2.7-8.1.1-slim: {}
+  2.7-8.1.1-slim-bookworm: {}
+  2.7-8.1.1-slim-trixie: {}
+  2.7-8.1.1-trixie: {}
+  2.7-8.1.1-windowsservercore: {}
+  2.7-8.1.1-windowsservercore-ltsc2022: {}
+  2.7-8.1.1-windowsservercore-ltsc2025: {}
   2.7-bookworm: {}
   2.7-bullseye: {}
   2.7-buster: {}
@@ -12124,6 +12442,24 @@ KnownTags:
   3.12-8.0.1-windowsservercore: {}
   3.12-8.0.1-windowsservercore-ltsc2022: {}
   3.12-8.0.1-windowsservercore-ltsc2025: {}
+  3.12-8.1: {}
+  3.12-8.1-bookworm: {}
+  3.12-8.1-slim: {}
+  3.12-8.1-slim-bookworm: {}
+  3.12-8.1-slim-trixie: {}
+  3.12-8.1-trixie: {}
+  3.12-8.1-windowsservercore: {}
+  3.12-8.1-windowsservercore-ltsc2022: {}
+  3.12-8.1-windowsservercore-ltsc2025: {}
+  3.12-8.1.1: {}
+  3.12-8.1.1-bookworm: {}
+  3.12-8.1.1-slim: {}
+  3.12-8.1.1-slim-bookworm: {}
+  3.12-8.1.1-slim-trixie: {}
+  3.12-8.1.1-trixie: {}
+  3.12-8.1.1-windowsservercore: {}
+  3.12-8.1.1-windowsservercore-ltsc2022: {}
+  3.12-8.1.1-windowsservercore-ltsc2025: {}
   3.12-bookworm: {}
   3.12-slim: {}
   3.12-slim-bookworm: {}

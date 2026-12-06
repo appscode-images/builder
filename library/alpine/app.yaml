@@ -50,10 +50,67 @@ Blocks:
       GitFetch: ""
   Directory: ""
   File: ""
-  GitCommit: 410e6fcf56b6bfd6e6b3acf0ab59a5ad1381ca54
+  GitCommit: e3235d97e31a55c7d7f83536f2522f4badbce1a7
   Tags:
-  - "20260805"
+  - "20261128"
   - edge
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: x86_64/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: armhf/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: armv7/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: aarch64/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: x86/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ppc64le/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: riscv64/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: s390x/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: ""
+  File: ""
+  GitCommit: a44d922fb68c01218a7bf6367a8b32b7099acfa9
+  Tags:
+  - 3.25.0
+  - "3.25"
+  - "3"
+  - latest
 - Architectures:
     amd64:
       Architecture: amd64
@@ -109,8 +166,6 @@ Blocks:
   Tags:
   - 3.24.4
   - "3.24"
-  - "3"
-  - latest
 - Architectures:
     amd64:
       Architecture: amd64
@@ -276,6 +331,60 @@ Blocks:
   Tags:
   - 3.21.10
   - "3.21"
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: x86_64/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: armhf/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: armv7/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: aarch64/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: x86/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ppc64le/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: riscv64/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: s390x/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: ""
+  File: ""
+  GitCommit: 410e6fcf56b6bfd6e6b3acf0ab59a5ad1381ca54
+  Tags:
+  - "20260805"
 - Architectures:
     amd64:
       Architecture: amd64
@@ -10369,6 +10478,8 @@ KnownTags:
   3.24.2: {}
   3.24.3: {}
   3.24.4: {}
+  "3.25": {}
+  3.25.0: {}
   "20190228": {}
   "20190408": {}
   "20190508": {}
@@ -10403,6 +10514,7 @@ KnownTags:
   "20251224": {}
   "20260127": {}
   "20260805": {}
+  "20261128": {}
   edge: {}
   latest: {}
 Name: alpine

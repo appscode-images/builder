@@ -100,6 +100,13 @@
     "10.1.4-fpm-alpine": {},
     "10.1.4-fpm-alpine3.23": {},
     "10.1.4-fpm-trixie": {},
+    "10.1.5": {},
+    "10.1.5-apache": {},
+    "10.1.5-apache-trixie": {},
+    "10.1.5-fpm": {},
+    "10.1.5-fpm-alpine": {},
+    "10.1.5-fpm-alpine3.23": {},
+    "10.1.5-fpm-trixie": {},
     "apache": {},
     "apache-trixie": {},
     "fpm": {},
@@ -113,16 +120,167 @@
       "Tags": [
         "apache",
         "apache-trixie",
-        "10.1.4-apache",
-        "10.1.4-apache-trixie",
+        "10.1.5-apache",
+        "10.1.5-apache-trixie",
         "10.1-apache",
         "10.1-apache-trixie",
         "10-apache",
         "10-apache-trixie",
         "latest",
-        "10.1.4",
+        "10.1.5",
         "10.1",
         "10"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v5": {
+          "Architecture": "arm32v5",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "324af961f2a190e9f0d9d9a1513447c33965f718",
+      "Directory": "latest/apache",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "fpm",
+        "fpm-trixie",
+        "10.1.5-fpm",
+        "10.1.5-fpm-trixie",
+        "10.1-fpm",
+        "10.1-fpm-trixie",
+        "10-fpm",
+        "10-fpm-trixie"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v5": {
+          "Architecture": "arm32v5",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "324af961f2a190e9f0d9d9a1513447c33965f718",
+      "Directory": "latest/fpm",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "fpm-alpine",
+        "fpm-alpine3.23",
+        "10.1.5-fpm-alpine",
+        "10.1.5-fpm-alpine3.23",
+        "10.1-fpm-alpine",
+        "10.1-fpm-alpine3.23",
+        "10-fpm-alpine",
+        "10-fpm-alpine3.23"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v6": {
+          "Architecture": "arm32v6",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "324af961f2a190e9f0d9d9a1513447c33965f718",
+      "Directory": "latest/fpm-alpine",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "10.1.4-apache",
+        "10.1.4-apache-trixie",
+        "10.1.4"
       ],
       "Architectures": {
         "amd64": {
@@ -167,14 +325,8 @@
     },
     {
       "Tags": [
-        "fpm",
-        "fpm-trixie",
         "10.1.4-fpm",
-        "10.1.4-fpm-trixie",
-        "10.1-fpm",
-        "10.1-fpm-trixie",
-        "10-fpm",
-        "10-fpm-trixie"
+        "10.1.4-fpm-trixie"
       ],
       "Architectures": {
         "amd64": {
@@ -219,14 +371,8 @@
     },
     {
       "Tags": [
-        "fpm-alpine",
-        "fpm-alpine3.23",
         "10.1.4-fpm-alpine",
-        "10.1.4-fpm-alpine3.23",
-        "10.1-fpm-alpine",
-        "10.1-fpm-alpine3.23",
-        "10-fpm-alpine",
-        "10-fpm-alpine3.23"
+        "10.1.4-fpm-alpine3.23"
       ],
       "Architectures": {
         "amd64": {

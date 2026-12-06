@@ -621,6 +621,7 @@
     "4.3-alpine3.22": {},
     "4.3-alpine3.23": {},
     "4.3-alpine3.24": {},
+    "4.3-alpine3.25": {},
     "4.3-bookworm": {},
     "4.3-bullseye": {},
     "4.3-buster": {},
@@ -718,6 +719,7 @@
     "4.3.7-alpine3.22": {},
     "4.3.7-alpine3.23": {},
     "4.3.7-alpine3.24": {},
+    "4.3.7-alpine3.25": {},
     "4.3.7-bookworm": {},
     "4.3.7-bullseye": {},
     "4.3.7-trixie": {},
@@ -732,6 +734,7 @@
     "5.0-alpine3.22": {},
     "5.0-alpine3.23": {},
     "5.0-alpine3.24": {},
+    "5.0-alpine3.25": {},
     "5.0-bookworm": {},
     "5.0-bullseye": {},
     "5.0-trixie": {},
@@ -746,6 +749,7 @@
     "5.0.0-alpine3.22": {},
     "5.0.0-alpine3.23": {},
     "5.0.0-alpine3.24": {},
+    "5.0.0-alpine3.25": {},
     "5.0.0-bookworm": {},
     "5.0.0-bullseye": {},
     "5.0.0-preview.1": {},
@@ -756,6 +760,7 @@
     "5.0.0-preview.1-alpine3.22": {},
     "5.0.0-preview.1-alpine3.23": {},
     "5.0.0-preview.1-alpine3.24": {},
+    "5.0.0-preview.1-alpine3.25": {},
     "5.0.0-preview.1-bookworm": {},
     "5.0.0-preview.1-bullseye": {},
     "5.0.0-preview.1-trixie": {},
@@ -876,10 +881,35 @@
     },
     {
       "Tags": [
-        "4.3.7-alpine3.24",
-        "4.3-alpine3.24",
+        "4.3.7-alpine3.25",
+        "4.3-alpine3.25",
         "4.3.7-alpine",
         "4.3-alpine"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6f33f2575f34499f02d72bcb15b17542d1c190e3",
+      "Directory": "4.3/alpine3.25",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "4.3.7-alpine3.24",
+        "4.3-alpine3.24"
       ],
       "Architectures": {
         "amd64": {
@@ -949,31 +979,6 @@
       },
       "GitCommit": "29c1c10f60a3d5d96c92c23ed8d07f5393c962b5",
       "Directory": "4.3/alpine3.22",
-      "File": ""
-    },
-    {
-      "Tags": [
-        "4.3.7-alpine3.21",
-        "4.3-alpine3.21"
-      ],
-      "Architectures": {
-        "amd64": {
-          "Architecture": "amd64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm64v8": {
-          "Architecture": "arm64v8",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        }
-      },
-      "GitCommit": "29c1c10f60a3d5d96c92c23ed8d07f5393c962b5",
-      "Directory": "4.3/alpine3.21",
       "File": ""
     },
     {
@@ -1088,12 +1093,38 @@
     },
     {
       "Tags": [
-        "5.0.0-preview.1-alpine3.24",
+        "5.0.0-preview.1-alpine3.25",
         "5.0.0-preview.1-alpine",
-        "5.0.0-alpine3.24",
-        "5.0-alpine3.24",
+        "5.0.0-alpine3.25",
+        "5.0-alpine3.25",
         "5.0.0-alpine",
         "5.0-alpine"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6f33f2575f34499f02d72bcb15b17542d1c190e3",
+      "Directory": "5.0/alpine3.25",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "5.0.0-preview.1-alpine3.24",
+        "5.0.0-alpine3.24",
+        "5.0-alpine3.24"
       ],
       "Architectures": {
         "amd64": {
@@ -1165,32 +1196,6 @@
       },
       "GitCommit": "2204a501180eac277a5c25375fdf2f8ee107ed3a",
       "Directory": "5.0/alpine3.22",
-      "File": ""
-    },
-    {
-      "Tags": [
-        "5.0.0-preview.1-alpine3.21",
-        "5.0.0-alpine3.21",
-        "5.0-alpine3.21"
-      ],
-      "Architectures": {
-        "amd64": {
-          "Architecture": "amd64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm64v8": {
-          "Architecture": "arm64v8",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        }
-      },
-      "GitCommit": "2204a501180eac277a5c25375fdf2f8ee107ed3a",
-      "Directory": "5.0/alpine3.21",
       "File": ""
     },
     {
@@ -1343,6 +1348,57 @@
       },
       "GitCommit": "c0367972017a7b87845bf33477e29b1fe64ccc4a",
       "Directory": "4.0/windowsservercore-ltsc2022",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "4.3.7-alpine3.21",
+        "4.3-alpine3.21"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "29c1c10f60a3d5d96c92c23ed8d07f5393c962b5",
+      "Directory": "4.3/alpine3.21",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "5.0.0-preview.1-alpine3.21",
+        "5.0.0-alpine3.21",
+        "5.0-alpine3.21"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "2204a501180eac277a5c25375fdf2f8ee107ed3a",
+      "Directory": "5.0/alpine3.21",
       "File": ""
     },
     {

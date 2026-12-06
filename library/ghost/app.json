@@ -1806,11 +1806,14 @@
     "6-alpine": {},
     "6-alpine3.22": {},
     "6-alpine3.23": {},
+    "6-alpine3.24": {},
     "6-bookworm": {},
     "6-next": {},
     "6-next-alpine": {},
     "6-next-alpine3.23": {},
+    "6-next-alpine3.24": {},
     "6-next-bookworm": {},
+    "6-next-trixie": {},
     "6.0": {},
     "6.0-alpine": {},
     "6.0.0": {},
@@ -2615,6 +2618,54 @@
     "6.8.1-alpine": {},
     "6.8.1-alpine3.22": {},
     "6.8.1-bookworm": {},
+    "6.80": {},
+    "6.80-alpine": {},
+    "6.80-alpine3.23": {},
+    "6.80-bookworm": {},
+    "6.80-next": {},
+    "6.80-next-alpine": {},
+    "6.80-next-alpine3.23": {},
+    "6.80-next-bookworm": {},
+    "6.80.0": {},
+    "6.80.0-alpine": {},
+    "6.80.0-alpine3.23": {},
+    "6.80.0-bookworm": {},
+    "6.80.0-next": {},
+    "6.80.0-next-alpine": {},
+    "6.80.0-next-alpine3.23": {},
+    "6.80.0-next-bookworm": {},
+    "6.81": {},
+    "6.81-alpine": {},
+    "6.81-alpine3.24": {},
+    "6.81-bookworm": {},
+    "6.81-next": {},
+    "6.81-next-alpine": {},
+    "6.81-next-alpine3.24": {},
+    "6.81-next-trixie": {},
+    "6.81.0": {},
+    "6.81.0-alpine": {},
+    "6.81.0-alpine3.24": {},
+    "6.81.0-bookworm": {},
+    "6.81.0-next": {},
+    "6.81.0-next-alpine": {},
+    "6.81.0-next-alpine3.24": {},
+    "6.81.0-next-trixie": {},
+    "6.81.1": {},
+    "6.81.1-alpine": {},
+    "6.81.1-alpine3.24": {},
+    "6.81.1-bookworm": {},
+    "6.81.1-next": {},
+    "6.81.1-next-alpine": {},
+    "6.81.1-next-alpine3.24": {},
+    "6.81.1-next-trixie": {},
+    "6.81.2": {},
+    "6.81.2-alpine": {},
+    "6.81.2-alpine3.24": {},
+    "6.81.2-bookworm": {},
+    "6.81.2-next": {},
+    "6.81.2-next-alpine": {},
+    "6.81.2-next-alpine3.24": {},
+    "6.81.2-next-trixie": {},
     "6.9": {},
     "6.9-alpine": {},
     "6.9-alpine3.22": {},
@@ -2636,24 +2687,489 @@
     "alpine": {},
     "alpine3.22": {},
     "alpine3.23": {},
+    "alpine3.24": {},
     "bookworm": {},
     "latest": {},
     "next": {},
     "next-alpine": {},
     "next-alpine3.23": {},
-    "next-bookworm": {}
+    "next-alpine3.24": {},
+    "next-bookworm": {},
+    "next-trixie": {}
   },
   "Blocks": [
+    {
+      "Tags": [
+        "6.81.2-bookworm",
+        "6.81.2",
+        "6.81-bookworm",
+        "6.81",
+        "6-bookworm",
+        "6",
+        "bookworm",
+        "latest"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "a18515b4ced164a9b265a3a686865b9181906313",
+      "Directory": "6/bookworm",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "6.81.2-alpine3.24",
+        "6.81.2-alpine",
+        "6.81-alpine3.24",
+        "6.81-alpine",
+        "6-alpine3.24",
+        "6-alpine",
+        "alpine3.24",
+        "alpine"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "a18515b4ced164a9b265a3a686865b9181906313",
+      "Directory": "6/alpine3.24",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "6.81.2-next-trixie",
+        "6.81.2-next",
+        "6.81-next-trixie",
+        "6.81-next",
+        "6-next-trixie",
+        "6-next",
+        "next-trixie",
+        "next"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "a18515b4ced164a9b265a3a686865b9181906313",
+      "Directory": "6-next/trixie",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "6.81.2-next-alpine3.24",
+        "6.81.2-next-alpine",
+        "6.81-next-alpine3.24",
+        "6.81-next-alpine",
+        "6-next-alpine3.24",
+        "6-next-alpine",
+        "next-alpine3.24",
+        "next-alpine"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "a18515b4ced164a9b265a3a686865b9181906313",
+      "Directory": "6-next/alpine3.24",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "6.81.1-bookworm",
+        "6.81.1"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "ad5a4aef49102876ca298c5f0b809dd68bb0e60f",
+      "Directory": "6/bookworm",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "6.81.1-alpine3.24",
+        "6.81.1-alpine"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "ad5a4aef49102876ca298c5f0b809dd68bb0e60f",
+      "Directory": "6/alpine3.24",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "6.81.1-next-trixie",
+        "6.81.1-next"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "ad5a4aef49102876ca298c5f0b809dd68bb0e60f",
+      "Directory": "6-next/trixie",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "6.81.1-next-alpine3.24",
+        "6.81.1-next-alpine"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "ad5a4aef49102876ca298c5f0b809dd68bb0e60f",
+      "Directory": "6-next/alpine3.24",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "6.81.0-bookworm",
+        "6.81.0"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "5d7a24bc6aad523f3d0be451610f8c46c6db3c02",
+      "Directory": "6/bookworm",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "6.81.0-alpine3.24",
+        "6.81.0-alpine"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "5d7a24bc6aad523f3d0be451610f8c46c6db3c02",
+      "Directory": "6/alpine3.24",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "6.81.0-next-trixie",
+        "6.81.0-next"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "5d7a24bc6aad523f3d0be451610f8c46c6db3c02",
+      "Directory": "6-next/trixie",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "6.81.0-next-alpine3.24",
+        "6.81.0-next-alpine"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "5d7a24bc6aad523f3d0be451610f8c46c6db3c02",
+      "Directory": "6-next/alpine3.24",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "6.80.0-bookworm",
+        "6.80.0",
+        "6.80-bookworm",
+        "6.80"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "731f82cd42341391314cdd3c85db30caa33947f4",
+      "Directory": "6/bookworm",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "6.80.0-alpine3.23",
+        "6.80.0-alpine",
+        "6.80-alpine3.23",
+        "6.80-alpine",
+        "6-alpine3.23",
+        "alpine3.23"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "731f82cd42341391314cdd3c85db30caa33947f4",
+      "Directory": "6/alpine3.23",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "6.80.0-next-bookworm",
+        "6.80.0-next",
+        "6.80-next-bookworm",
+        "6.80-next",
+        "6-next-bookworm",
+        "next-bookworm"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "731f82cd42341391314cdd3c85db30caa33947f4",
+      "Directory": "6-next/bookworm",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "6.80.0-next-alpine3.23",
+        "6.80.0-next-alpine",
+        "6.80-next-alpine3.23",
+        "6.80-next-alpine",
+        "6-next-alpine3.23",
+        "next-alpine3.23"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "731f82cd42341391314cdd3c85db30caa33947f4",
+      "Directory": "6-next/alpine3.23",
+      "File": ""
+    },
     {
       "Tags": [
         "6.79.0-bookworm",
         "6.79.0",
         "6.79-bookworm",
-        "6.79",
-        "6-bookworm",
-        "6",
-        "bookworm",
-        "latest"
+        "6.79"
       ],
       "Architectures": {
         "amd64": {
@@ -2687,11 +3203,7 @@
         "6.79.0-alpine3.23",
         "6.79.0-alpine",
         "6.79-alpine3.23",
-        "6.79-alpine",
-        "6-alpine3.23",
-        "6-alpine",
-        "alpine3.23",
-        "alpine"
+        "6.79-alpine"
       ],
       "Architectures": {
         "amd64": {
@@ -2718,11 +3230,7 @@
         "6.79.0-next-bookworm",
         "6.79.0-next",
         "6.79-next-bookworm",
-        "6.79-next",
-        "6-next-bookworm",
-        "6-next",
-        "next-bookworm",
-        "next"
+        "6.79-next"
       ],
       "Architectures": {
         "amd64": {
@@ -2749,11 +3257,7 @@
         "6.79.0-next-alpine3.23",
         "6.79.0-next-alpine",
         "6.79-next-alpine3.23",
-        "6.79-next-alpine",
-        "6-next-alpine3.23",
-        "6-next-alpine",
-        "next-alpine3.23",
-        "next-alpine"
+        "6.79-next-alpine"
       ],
       "Architectures": {
         "amd64": {

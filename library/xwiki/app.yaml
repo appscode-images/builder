@@ -14,14 +14,14 @@ Blocks:
       GitFetch: ""
   Directory: 18/mysql-tomcat
   File: ""
-  GitCommit: 58c5dc6ddb7fb4d948b98b33c218f21d0085dd16
+  GitCommit: 6bbc8de7dc4e3effc2dffcaa6a8eb8faf7189bcc
   Tags:
   - "18"
-  - "18.9"
-  - 18.9.0
+  - "18.10"
+  - 18.10.0
   - 18-mysql-tomcat
-  - 18.9-mysql-tomcat
-  - 18.9.0-mysql-tomcat
+  - 18.10-mysql-tomcat
+  - 18.10.0-mysql-tomcat
   - mysql-tomcat
   - stable-mysql-tomcat
   - stable-mysql
@@ -42,11 +42,11 @@ Blocks:
       GitFetch: ""
   Directory: 18/postgres-tomcat
   File: ""
-  GitCommit: 58c5dc6ddb7fb4d948b98b33c218f21d0085dd16
+  GitCommit: 6bbc8de7dc4e3effc2dffcaa6a8eb8faf7189bcc
   Tags:
   - 18-postgres-tomcat
-  - 18.9-postgres-tomcat
-  - 18.9.0-postgres-tomcat
+  - 18.10-postgres-tomcat
+  - 18.10.0-postgres-tomcat
   - postgres-tomcat
   - stable-postgres-tomcat
   - stable-postgres
@@ -65,11 +65,11 @@ Blocks:
       GitFetch: ""
   Directory: 18/mariadb-tomcat
   File: ""
-  GitCommit: 58c5dc6ddb7fb4d948b98b33c218f21d0085dd16
+  GitCommit: 6bbc8de7dc4e3effc2dffcaa6a8eb8faf7189bcc
   Tags:
   - 18-mariadb-tomcat
-  - 18.9-mariadb-tomcat
-  - 18.9.0-mariadb-tomcat
+  - 18.10-mariadb-tomcat
+  - 18.10.0-mariadb-tomcat
   - mariadb-tomcat
   - stable-mariadb-tomcat
   - stable-mariadb
@@ -88,12 +88,12 @@ Blocks:
       GitFetch: ""
   Directory: 18.4/mysql-tomcat
   File: ""
-  GitCommit: 58c5dc6ddb7fb4d948b98b33c218f21d0085dd16
+  GitCommit: bc6db0558117886ec4c1364273598d08a1009437
   Tags:
   - "18.4"
-  - 18.4.8
+  - 18.4.9
   - 18.4-mysql-tomcat
-  - 18.4.8-mysql-tomcat
+  - 18.4.9-mysql-tomcat
 - Architectures:
     amd64:
       Architecture: amd64
@@ -109,10 +109,10 @@ Blocks:
       GitFetch: ""
   Directory: 18.4/postgres-tomcat
   File: ""
-  GitCommit: 58c5dc6ddb7fb4d948b98b33c218f21d0085dd16
+  GitCommit: bc6db0558117886ec4c1364273598d08a1009437
   Tags:
   - 18.4-postgres-tomcat
-  - 18.4.8-postgres-tomcat
+  - 18.4.9-postgres-tomcat
 - Architectures:
     amd64:
       Architecture: amd64
@@ -128,10 +128,10 @@ Blocks:
       GitFetch: ""
   Directory: 18.4/mariadb-tomcat
   File: ""
-  GitCommit: 58c5dc6ddb7fb4d948b98b33c218f21d0085dd16
+  GitCommit: bc6db0558117886ec4c1364273598d08a1009437
   Tags:
   - 18.4-mariadb-tomcat
-  - 18.4.8-mariadb-tomcat
+  - 18.4.9-mariadb-tomcat
 - Architectures:
     amd64:
       Architecture: amd64
@@ -147,7 +147,7 @@ Blocks:
       GitFetch: ""
   Directory: 17/mysql-tomcat
   File: ""
-  GitCommit: 35bc01b3e196afafcee350f903f95e0908f04643
+  GitCommit: e84432fc826a3b3482139e3b4522797fa803aad2
   Tags:
   - "17"
   - "17.10"
@@ -173,7 +173,7 @@ Blocks:
       GitFetch: ""
   Directory: 17/postgres-tomcat
   File: ""
-  GitCommit: 35bc01b3e196afafcee350f903f95e0908f04643
+  GitCommit: e84432fc826a3b3482139e3b4522797fa803aad2
   Tags:
   - 17-postgres-tomcat
   - 17.10-postgres-tomcat
@@ -195,7 +195,7 @@ Blocks:
       GitFetch: ""
   Directory: 17/mariadb-tomcat
   File: ""
-  GitCommit: 35bc01b3e196afafcee350f903f95e0908f04643
+  GitCommit: e84432fc826a3b3482139e3b4522797fa803aad2
   Tags:
   - 17-mariadb-tomcat
   - 17.10-mariadb-tomcat
@@ -265,6 +265,120 @@ Blocks:
   - 16-mariadb-tomcat
   - 16.10-mariadb-tomcat
   - 16.10.19-mariadb-tomcat
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 18.4/mysql-tomcat
+  File: ""
+  GitCommit: e84432fc826a3b3482139e3b4522797fa803aad2
+  Tags:
+  - 18.4.8
+  - 18.4.8-mysql-tomcat
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 18.4/postgres-tomcat
+  File: ""
+  GitCommit: e84432fc826a3b3482139e3b4522797fa803aad2
+  Tags:
+  - 18.4.8-postgres-tomcat
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 18.4/mariadb-tomcat
+  File: ""
+  GitCommit: e84432fc826a3b3482139e3b4522797fa803aad2
+  Tags:
+  - 18.4.8-mariadb-tomcat
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 18/mysql-tomcat
+  File: ""
+  GitCommit: 58c5dc6ddb7fb4d948b98b33c218f21d0085dd16
+  Tags:
+  - "18.9"
+  - 18.9.0
+  - 18.9-mysql-tomcat
+  - 18.9.0-mysql-tomcat
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 18/postgres-tomcat
+  File: ""
+  GitCommit: 58c5dc6ddb7fb4d948b98b33c218f21d0085dd16
+  Tags:
+  - 18.9-postgres-tomcat
+  - 18.9.0-postgres-tomcat
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 18/mariadb-tomcat
+  File: ""
+  GitCommit: 58c5dc6ddb7fb4d948b98b33c218f21d0085dd16
+  Tags:
+  - 18.9-mariadb-tomcat
+  - 18.9.0-mariadb-tomcat
 - Architectures:
     amd64:
       Architecture: amd64
@@ -14742,6 +14856,10 @@ KnownTags:
   18.4.8-mariadb-tomcat: {}
   18.4.8-mysql-tomcat: {}
   18.4.8-postgres-tomcat: {}
+  18.4.9: {}
+  18.4.9-mariadb-tomcat: {}
+  18.4.9-mysql-tomcat: {}
+  18.4.9-postgres-tomcat: {}
   "18.5": {}
   18.5-mariadb-tomcat: {}
   18.5-mysql-tomcat: {}
@@ -14782,6 +14900,14 @@ KnownTags:
   18.9.0-mariadb-tomcat: {}
   18.9.0-mysql-tomcat: {}
   18.9.0-postgres-tomcat: {}
+  "18.10": {}
+  18.10-mariadb-tomcat: {}
+  18.10-mysql-tomcat: {}
+  18.10-postgres-tomcat: {}
+  18.10.0: {}
+  18.10.0-mariadb-tomcat: {}
+  18.10.0-mysql-tomcat: {}
+  18.10.0-postgres-tomcat: {}
   latest: {}
   latest-mysql-tomcat: {}
   latest-postgres: {}
