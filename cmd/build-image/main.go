@@ -255,6 +255,10 @@ func Build(sh *shell.Session, libRepoURL, repoURL string, cherrypicks []string, 
 				return err
 			}
 		}
+		err = lib.KeepForkWorkflows(sh)
+		if err != nil {
+			return err
+		}
 		err = sh.Command("git", "push", "origin", "HEAD", "-f").Run()
 		if err != nil {
 			return err
@@ -274,6 +278,10 @@ func Build(sh *shell.Session, libRepoURL, repoURL string, cherrypicks []string, 
 			if err != nil {
 				return err
 			}
+		}
+		err = lib.KeepForkWorkflows(sh)
+		if err != nil {
+			return err
 		}
 		err = sh.Command("git", "push", "origin", "HEAD", "-f").Run()
 		if err != nil {
