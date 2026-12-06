@@ -255,9 +255,12 @@ func Build(sh *shell.Session, libRepoURL, repoURL string, cherrypicks []string, 
 				return err
 			}
 		}
-		err = lib.KeepForkWorkflows(sh)
-		if err != nil {
-			return err
+		// MariaDB's upstream pins carry newer .github/workflows than the fork; see KeepForkWorkflows.
+		if name == "mariadb" {
+			err = lib.KeepForkWorkflows(sh)
+			if err != nil {
+				return err
+			}
 		}
 		err = sh.Command("git", "push", "origin", "HEAD", "-f").Run()
 		if err != nil {
@@ -279,9 +282,12 @@ func Build(sh *shell.Session, libRepoURL, repoURL string, cherrypicks []string, 
 				return err
 			}
 		}
-		err = lib.KeepForkWorkflows(sh)
-		if err != nil {
-			return err
+		// MariaDB's upstream pins carry newer .github/workflows than the fork; see KeepForkWorkflows.
+		if name == "mariadb" {
+			err = lib.KeepForkWorkflows(sh)
+			if err != nil {
+				return err
+			}
 		}
 		err = sh.Command("git", "push", "origin", "HEAD", "-f").Run()
 		if err != nil {
