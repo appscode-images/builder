@@ -28,6 +28,8 @@ var skipApps sets.String
 // Read from Git directly
 func main() {
 	skipList := []string{
+		"db2",
+		"documentdb-local",
 		"druid",
 		"ferretdb",
 		"kibana",

@@ -16,6 +16,8 @@ var skipApps sets.String
 
 func main() {
 	skipList := []string{
+		"db2",
+		"documentdb-local",
 		"elastic",
 		"ferretdb",
 		"kibana",
