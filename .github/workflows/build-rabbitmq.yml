@@ -19,7 +19,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        tag: [4.2.4-management-alpine, 4.0.4-management-alpine, 3.13.4-management-alpine, 3.12.12-management-alpine]
+        tag: [4.4.1-management-alpine, 4.3.8-management-alpine, 4.2.9-management-alpine, 4.2.4-management-alpine, 4.0.4-management-alpine, 3.13.4-management-alpine, 3.12.12-management-alpine]
     steps:
     - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
 
