@@ -18,12 +18,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        tag: [2.6.1, 2.6.2, 2.6.7, 2.6.9, 2.6.11, 2.6.15, 3.0.0]
+        tag: [2.6.1, 2.6.2, 2.6.7, 2.6.9, 2.6.11, 2.6.15, 3.0.0, 3.0.7]
         variant: [""]
         include:
           - tag: 2.6.15
             variant: -gpu
           - tag: 3.0.0
+            variant: -gpu
+          - tag: 3.0.7
             variant: -gpu
     steps:
     - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
