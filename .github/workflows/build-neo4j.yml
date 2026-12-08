@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: '0 0 */14 * *'
   workflow_dispatch:
+  # TEMPORARY: build from this branch before the workflow exists on master
+  push:
+    branches:
+      - build-neo4j-enterprise
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.head_ref || github.ref }}
