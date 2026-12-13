@@ -50,11 +50,11 @@ Blocks:
       GitFetch: ""
   Directory: 4.1-rc/trixie
   File: ""
-  GitCommit: cb7ae85544be1bfc8c349790d260cee36743320f
+  GitCommit: 5ab23bfb4b8e4efe3e2d7b2e06d73dcac17b1dbf
   Tags:
-  - 4.1.0-preview1-trixie
+  - 4.1.0-preview2-trixie
   - 4.1-rc-trixie
-  - 4.1.0-preview1
+  - 4.1.0-preview2
   - 4.1-rc
 - Architectures:
     amd64:
@@ -107,11 +107,11 @@ Blocks:
       GitFetch: ""
   Directory: 4.1-rc/slim-trixie
   File: ""
-  GitCommit: cb7ae85544be1bfc8c349790d260cee36743320f
+  GitCommit: 5ab23bfb4b8e4efe3e2d7b2e06d73dcac17b1dbf
   Tags:
-  - 4.1.0-preview1-slim-trixie
+  - 4.1.0-preview2-slim-trixie
   - 4.1-rc-slim-trixie
-  - 4.1.0-preview1-slim
+  - 4.1.0-preview2-slim
   - 4.1-rc-slim
 - Architectures:
     amd64:
@@ -146,9 +146,9 @@ Blocks:
       GitFetch: ""
   Directory: 4.1-rc/bookworm
   File: ""
-  GitCommit: cb7ae85544be1bfc8c349790d260cee36743320f
+  GitCommit: 5ab23bfb4b8e4efe3e2d7b2e06d73dcac17b1dbf
   Tags:
-  - 4.1.0-preview1-bookworm
+  - 4.1.0-preview2-bookworm
   - 4.1-rc-bookworm
 - Architectures:
     amd64:
@@ -183,10 +183,67 @@ Blocks:
       GitFetch: ""
   Directory: 4.1-rc/slim-bookworm
   File: ""
-  GitCommit: cb7ae85544be1bfc8c349790d260cee36743320f
+  GitCommit: 5ab23bfb4b8e4efe3e2d7b2e06d73dcac17b1dbf
   Tags:
-  - 4.1.0-preview1-slim-bookworm
+  - 4.1.0-preview2-slim-bookworm
   - 4.1-rc-slim-bookworm
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 4.1-rc/alpine3.25
+  File: ""
+  GitCommit: 5ab23bfb4b8e4efe3e2d7b2e06d73dcac17b1dbf
+  Tags:
+  - 4.1.0-preview2-alpine3.25
+  - 4.1-rc-alpine3.25
+  - 4.1.0-preview2-alpine
+  - 4.1-rc-alpine
 - Architectures:
     amd64:
       Architecture: amd64
@@ -238,67 +295,10 @@ Blocks:
       GitFetch: ""
   Directory: 4.1-rc/alpine3.24
   File: ""
-  GitCommit: cb7ae85544be1bfc8c349790d260cee36743320f
+  GitCommit: 5ab23bfb4b8e4efe3e2d7b2e06d73dcac17b1dbf
   Tags:
-  - 4.1.0-preview1-alpine3.24
+  - 4.1.0-preview2-alpine3.24
   - 4.1-rc-alpine3.24
-  - 4.1.0-preview1-alpine
-  - 4.1-rc-alpine
-- Architectures:
-    amd64:
-      Architecture: amd64
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm32v6:
-      Architecture: arm32v6
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm32v7:
-      Architecture: arm32v7
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm64v8:
-      Architecture: arm64v8
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    i386:
-      Architecture: i386
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    ppc64le:
-      Architecture: ppc64le
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    riscv64:
-      Architecture: riscv64
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    s390x:
-      Architecture: s390x
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-  Directory: 4.1-rc/alpine3.23
-  File: ""
-  GitCommit: cb7ae85544be1bfc8c349790d260cee36743320f
-  Tags:
-  - 4.1.0-preview1-alpine3.23
-  - 4.1-rc-alpine3.23
 - Architectures:
     amd64:
       Architecture: amd64
@@ -411,7 +411,7 @@ Blocks:
       GitFetch: ""
   Directory: 4.0/slim-trixie
   File: ""
-  GitCommit: 9c4fe994a013eba757c5b33eb7bf6132214ea611
+  GitCommit: 9f818e83beee306d0f86d8aaf4fb9f16d8f8a741
   Tags:
   - 4.0.10-slim-trixie
   - 4.0-slim-trixie
@@ -493,12 +493,73 @@ Blocks:
       GitFetch: ""
   Directory: 4.0/slim-bookworm
   File: ""
-  GitCommit: 9c4fe994a013eba757c5b33eb7bf6132214ea611
+  GitCommit: 9f818e83beee306d0f86d8aaf4fb9f16d8f8a741
   Tags:
   - 4.0.10-slim-bookworm
   - 4.0-slim-bookworm
   - 4-slim-bookworm
   - slim-bookworm
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 4.0/alpine3.25
+  File: ""
+  GitCommit: d52af8b20285050472710cdce4b3a0bc5133dc5c
+  Tags:
+  - 4.0.10-alpine3.25
+  - 4.0-alpine3.25
+  - 4-alpine3.25
+  - alpine3.25
+  - 4.0.10-alpine
+  - 4.0-alpine
+  - 4-alpine
+  - alpine
 - Architectures:
     amd64:
       Architecture: amd64
@@ -556,67 +617,6 @@ Blocks:
   - 4.0-alpine3.24
   - 4-alpine3.24
   - alpine3.24
-  - 4.0.10-alpine
-  - 4.0-alpine
-  - 4-alpine
-  - alpine
-- Architectures:
-    amd64:
-      Architecture: amd64
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm32v6:
-      Architecture: arm32v6
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm32v7:
-      Architecture: arm32v7
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm64v8:
-      Architecture: arm64v8
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    i386:
-      Architecture: i386
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    ppc64le:
-      Architecture: ppc64le
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    riscv64:
-      Architecture: riscv64
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    s390x:
-      Architecture: s390x
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-  Directory: 4.0/alpine3.23
-  File: ""
-  GitCommit: 9c4fe994a013eba757c5b33eb7bf6132214ea611
-  Tags:
-  - 4.0.10-alpine3.23
-  - 4.0-alpine3.23
-  - 4-alpine3.23
-  - alpine3.23
 - Architectures:
     amd64:
       Architecture: amd64
@@ -727,7 +727,7 @@ Blocks:
       GitFetch: ""
   Directory: 3.4/slim-trixie
   File: ""
-  GitCommit: 5987de907860fc09fa7161c88276e0744babf8c6
+  GitCommit: 9f818e83beee306d0f86d8aaf4fb9f16d8f8a741
   Tags:
   - 3.4.13-slim-trixie
   - 3.4-slim-trixie
@@ -806,11 +806,70 @@ Blocks:
       GitFetch: ""
   Directory: 3.4/slim-bookworm
   File: ""
-  GitCommit: 5987de907860fc09fa7161c88276e0744babf8c6
+  GitCommit: 9f818e83beee306d0f86d8aaf4fb9f16d8f8a741
   Tags:
   - 3.4.13-slim-bookworm
   - 3.4-slim-bookworm
   - 3-slim-bookworm
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 3.4/alpine3.25
+  File: ""
+  GitCommit: d52af8b20285050472710cdce4b3a0bc5133dc5c
+  Tags:
+  - 3.4.13-alpine3.25
+  - 3.4-alpine3.25
+  - 3-alpine3.25
+  - 3.4.13-alpine
+  - 3.4-alpine
+  - 3-alpine
 - Architectures:
     amd64:
       Architecture: amd64
@@ -867,65 +926,6 @@ Blocks:
   - 3.4.13-alpine3.24
   - 3.4-alpine3.24
   - 3-alpine3.24
-  - 3.4.13-alpine
-  - 3.4-alpine
-  - 3-alpine
-- Architectures:
-    amd64:
-      Architecture: amd64
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm32v6:
-      Architecture: arm32v6
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm32v7:
-      Architecture: arm32v7
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm64v8:
-      Architecture: arm64v8
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    i386:
-      Architecture: i386
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    ppc64le:
-      Architecture: ppc64le
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    riscv64:
-      Architecture: riscv64
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    s390x:
-      Architecture: s390x
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-  Directory: 3.4/alpine3.23
-  File: ""
-  GitCommit: 5987de907860fc09fa7161c88276e0744babf8c6
-  Tags:
-  - 3.4.13-alpine3.23
-  - 3.4-alpine3.23
-  - 3-alpine3.23
 - Architectures:
     amd64:
       Architecture: amd64
@@ -1034,7 +1034,7 @@ Blocks:
       GitFetch: ""
   Directory: 3.3/slim-trixie
   File: ""
-  GitCommit: 398563132dc75e8b8cb6607c43251b9da5958127
+  GitCommit: 9f818e83beee306d0f86d8aaf4fb9f16d8f8a741
   Tags:
   - 3.3.14-slim-trixie
   - 3.3-slim-trixie
@@ -1110,10 +1110,67 @@ Blocks:
       GitFetch: ""
   Directory: 3.3/slim-bookworm
   File: ""
-  GitCommit: 398563132dc75e8b8cb6607c43251b9da5958127
+  GitCommit: 9f818e83beee306d0f86d8aaf4fb9f16d8f8a741
   Tags:
   - 3.3.14-slim-bookworm
   - 3.3-slim-bookworm
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 3.3/alpine3.25
+  File: ""
+  GitCommit: d52af8b20285050472710cdce4b3a0bc5133dc5c
+  Tags:
+  - 3.3.14-alpine3.25
+  - 3.3-alpine3.25
+  - 3.3.14-alpine
+  - 3.3-alpine
 - Architectures:
     amd64:
       Architecture: amd64
@@ -1169,8 +1226,465 @@ Blocks:
   Tags:
   - 3.3.14-alpine3.24
   - 3.3-alpine3.24
-  - 3.3.14-alpine
-  - 3.3-alpine
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v5:
+      Architecture: arm32v5
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 4.1-rc/trixie
+  File: ""
+  GitCommit: cb7ae85544be1bfc8c349790d260cee36743320f
+  Tags:
+  - 4.1.0-preview1-trixie
+  - 4.1.0-preview1
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v5:
+      Architecture: arm32v5
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 4.1-rc/slim-trixie
+  File: ""
+  GitCommit: 9f818e83beee306d0f86d8aaf4fb9f16d8f8a741
+  Tags:
+  - 4.1.0-preview1-slim-trixie
+  - 4.1.0-preview1-slim
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 4.1-rc/bookworm
+  File: ""
+  GitCommit: cb7ae85544be1bfc8c349790d260cee36743320f
+  Tags:
+  - 4.1.0-preview1-bookworm
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 4.1-rc/slim-bookworm
+  File: ""
+  GitCommit: 9f818e83beee306d0f86d8aaf4fb9f16d8f8a741
+  Tags:
+  - 4.1.0-preview1-slim-bookworm
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 4.1-rc/alpine3.25
+  File: ""
+  GitCommit: d52af8b20285050472710cdce4b3a0bc5133dc5c
+  Tags:
+  - 4.1.0-preview1-alpine3.25
+  - 4.1.0-preview1-alpine
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 4.1-rc/alpine3.24
+  File: ""
+  GitCommit: cb7ae85544be1bfc8c349790d260cee36743320f
+  Tags:
+  - 4.1.0-preview1-alpine3.24
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 4.1-rc/alpine3.23
+  File: ""
+  GitCommit: cb7ae85544be1bfc8c349790d260cee36743320f
+  Tags:
+  - 4.1.0-preview1-alpine3.23
+  - 4.1-rc-alpine3.23
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 4.0/alpine3.23
+  File: ""
+  GitCommit: 9c4fe994a013eba757c5b33eb7bf6132214ea611
+  Tags:
+  - 4.0.10-alpine3.23
+  - 4.0-alpine3.23
+  - 4-alpine3.23
+  - alpine3.23
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 3.4/alpine3.23
+  File: ""
+  GitCommit: 5987de907860fc09fa7161c88276e0744babf8c6
+  Tags:
+  - 3.4.13-alpine3.23
+  - 3.4-alpine3.23
+  - 3-alpine3.23
 - Architectures:
     amd64:
       Architecture: amd64
@@ -43765,6 +44279,7 @@ KnownTags:
   3-alpine3.22: {}
   3-alpine3.23: {}
   3-alpine3.24: {}
+  3-alpine3.25: {}
   3-bookworm: {}
   3-bullseye: {}
   3-buster: {}
@@ -44191,6 +44706,7 @@ KnownTags:
   3.3-alpine3.22: {}
   3.3-alpine3.23: {}
   3.3-alpine3.24: {}
+  3.3-alpine3.25: {}
   3.3-bookworm: {}
   3.3-bullseye: {}
   3.3-rc: {}
@@ -44386,6 +44902,7 @@ KnownTags:
   3.3.14-alpine: {}
   3.3.14-alpine3.23: {}
   3.3.14-alpine3.24: {}
+  3.3.14-alpine3.25: {}
   3.3.14-bookworm: {}
   3.3.14-slim: {}
   3.3.14-slim-bookworm: {}
@@ -44398,6 +44915,7 @@ KnownTags:
   3.4-alpine3.22: {}
   3.4-alpine3.23: {}
   3.4-alpine3.24: {}
+  3.4-alpine3.25: {}
   3.4-bookworm: {}
   3.4-bullseye: {}
   3.4-rc: {}
@@ -44562,6 +45080,7 @@ KnownTags:
   3.4.13-alpine: {}
   3.4.13-alpine3.23: {}
   3.4.13-alpine3.24: {}
+  3.4.13-alpine3.25: {}
   3.4.13-bookworm: {}
   3.4.13-slim: {}
   3.4.13-slim-bookworm: {}
@@ -44596,6 +45115,7 @@ KnownTags:
   4-alpine3.22: {}
   4-alpine3.23: {}
   4-alpine3.24: {}
+  4-alpine3.25: {}
   4-bookworm: {}
   4-slim: {}
   4-slim-bookworm: {}
@@ -44606,6 +45126,7 @@ KnownTags:
   4.0-alpine3.22: {}
   4.0-alpine3.23: {}
   4.0-alpine3.24: {}
+  4.0-alpine3.25: {}
   4.0-bookworm: {}
   4.0-rc: {}
   4.0-rc-alpine: {}
@@ -44735,6 +45256,7 @@ KnownTags:
   4.0.10-alpine: {}
   4.0.10-alpine3.23: {}
   4.0.10-alpine3.24: {}
+  4.0.10-alpine3.25: {}
   4.0.10-bookworm: {}
   4.0.10-slim: {}
   4.0.10-slim-bookworm: {}
@@ -44744,6 +45266,7 @@ KnownTags:
   4.1-rc-alpine: {}
   4.1-rc-alpine3.23: {}
   4.1-rc-alpine3.24: {}
+  4.1-rc-alpine3.25: {}
   4.1-rc-bookworm: {}
   4.1-rc-slim: {}
   4.1-rc-slim-bookworm: {}
@@ -44753,11 +45276,21 @@ KnownTags:
   4.1.0-preview1-alpine: {}
   4.1.0-preview1-alpine3.23: {}
   4.1.0-preview1-alpine3.24: {}
+  4.1.0-preview1-alpine3.25: {}
   4.1.0-preview1-bookworm: {}
   4.1.0-preview1-slim: {}
   4.1.0-preview1-slim-bookworm: {}
   4.1.0-preview1-slim-trixie: {}
   4.1.0-preview1-trixie: {}
+  4.1.0-preview2: {}
+  4.1.0-preview2-alpine: {}
+  4.1.0-preview2-alpine3.24: {}
+  4.1.0-preview2-alpine3.25: {}
+  4.1.0-preview2-bookworm: {}
+  4.1.0-preview2-slim: {}
+  4.1.0-preview2-slim-bookworm: {}
+  4.1.0-preview2-slim-trixie: {}
+  4.1.0-preview2-trixie: {}
   alpine: {}
   alpine3.4: {}
   alpine3.6: {}
@@ -44779,6 +45312,7 @@ KnownTags:
   alpine3.22: {}
   alpine3.23: {}
   alpine3.24: {}
+  alpine3.25: {}
   bookworm: {}
   bullseye: {}
   buster: {}

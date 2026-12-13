@@ -184,6 +184,7 @@
     "9.7": {},
     "9.7.2-2": {},
     "9.7.2-3": {},
+    "9.7.4-4": {},
     "centos": {},
     "jessie": {},
     "latest": {},
@@ -251,6 +252,7 @@
     "ps-9.7": {},
     "ps-9.7.2-2": {},
     "ps-9.7.2-3": {},
+    "ps-9.7.4-4": {},
     "psmdb-3.6": {},
     "psmdb-3.6.10": {},
     "psmdb-3.6.11": {},
@@ -371,15 +373,15 @@
   "Blocks": [
     {
       "Tags": [
-        "9.7.2-3",
+        "9.7.4-4",
         "9.7",
         "9",
-        "ps-9.7.2-3",
+        "ps-9.7.4-4",
         "ps-9.7",
         "ps-9"
       ],
       "Architectures": null,
-      "GitCommit": "91391598878bb16a47a2655147cb85878858ca36",
+      "GitCommit": "552e990ea9a77115b02d0d9252e9ff70fa12fce6",
       "Directory": "percona-server-9.x",
       "File": "Dockerfile-dockerhub"
     },
@@ -438,6 +440,16 @@
       "Architectures": null,
       "GitCommit": "c721e628d1427de4e03353c10d40611fe5bc1ad4",
       "Directory": "percona-server-mongodb-6.0",
+      "File": "Dockerfile-dockerhub"
+    },
+    {
+      "Tags": [
+        "9.7.2-3",
+        "ps-9.7.2-3"
+      ],
+      "Architectures": null,
+      "GitCommit": "91391598878bb16a47a2655147cb85878858ca36",
+      "Directory": "percona-server-9.x",
       "File": "Dockerfile-dockerhub"
     },
     {

@@ -19,6 +19,7 @@
     "1-alpine3.22": {},
     "1-alpine3.23": {},
     "1-alpine3.24": {},
+    "1-alpine3.25": {},
     "1-alpine3.5": {},
     "1-alpine3.6": {},
     "1-alpine3.7": {},
@@ -3737,6 +3738,7 @@
     "1.26-alpine3.22": {},
     "1.26-alpine3.23": {},
     "1.26-alpine3.24": {},
+    "1.26-alpine3.25": {},
     "1.26-bookworm": {},
     "1.26-nanoserver": {},
     "1.26-nanoserver-ltsc2022": {},
@@ -3805,6 +3807,18 @@
     "1.26.11-windowsservercore": {},
     "1.26.11-windowsservercore-ltsc2022": {},
     "1.26.11-windowsservercore-ltsc2025": {},
+    "1.26.12": {},
+    "1.26.12-alpine": {},
+    "1.26.12-alpine3.24": {},
+    "1.26.12-alpine3.25": {},
+    "1.26.12-bookworm": {},
+    "1.26.12-nanoserver": {},
+    "1.26.12-nanoserver-ltsc2022": {},
+    "1.26.12-nanoserver-ltsc2025": {},
+    "1.26.12-trixie": {},
+    "1.26.12-windowsservercore": {},
+    "1.26.12-windowsservercore-ltsc2022": {},
+    "1.26.12-windowsservercore-ltsc2025": {},
     "1.26.2": {},
     "1.26.2-alpine": {},
     "1.26.2-alpine3.22": {},
@@ -3942,6 +3956,7 @@
     "1.27-alpine": {},
     "1.27-alpine3.23": {},
     "1.27-alpine3.24": {},
+    "1.27-alpine3.25": {},
     "1.27-bookworm": {},
     "1.27-nanoserver": {},
     "1.27-nanoserver-ltsc2022": {},
@@ -4022,6 +4037,18 @@
     "1.27.4-windowsservercore": {},
     "1.27.4-windowsservercore-ltsc2022": {},
     "1.27.4-windowsservercore-ltsc2025": {},
+    "1.27.5": {},
+    "1.27.5-alpine": {},
+    "1.27.5-alpine3.24": {},
+    "1.27.5-alpine3.25": {},
+    "1.27.5-bookworm": {},
+    "1.27.5-nanoserver": {},
+    "1.27.5-nanoserver-ltsc2022": {},
+    "1.27.5-nanoserver-ltsc2025": {},
+    "1.27.5-trixie": {},
+    "1.27.5-windowsservercore": {},
+    "1.27.5-windowsservercore-ltsc2022": {},
+    "1.27.5-windowsservercore-ltsc2025": {},
     "1.27rc1": {},
     "1.27rc1-alpine": {},
     "1.27rc1-alpine3.23": {},
@@ -4426,6 +4453,7 @@
     "alpine3.22": {},
     "alpine3.23": {},
     "alpine3.24": {},
+    "alpine3.25": {},
     "alpine3.5": {},
     "alpine3.6": {},
     "alpine3.7": {},
@@ -5046,12 +5074,19 @@
     "tip-20261127-alpine3.24": {},
     "tip-20261127-bookworm": {},
     "tip-20261127-trixie": {},
+    "tip-20261206": {},
+    "tip-20261206-alpine": {},
+    "tip-20261206-alpine3.24": {},
+    "tip-20261206-alpine3.25": {},
+    "tip-20261206-bookworm": {},
+    "tip-20261206-trixie": {},
     "tip-alpine": {},
     "tip-alpine3.20": {},
     "tip-alpine3.21": {},
     "tip-alpine3.22": {},
     "tip-alpine3.23": {},
     "tip-alpine3.24": {},
+    "tip-alpine3.25": {},
     "tip-bookworm": {},
     "tip-bullseye": {},
     "tip-trixie": {},
@@ -5068,14 +5103,916 @@
   "Blocks": [
     {
       "Tags": [
-        "1.27.4-trixie",
+        "1.27.5-trixie",
         "1.27-trixie",
         "1-trixie",
         "trixie",
-        "1.27.4",
+        "1.27.5",
         "1.27",
         "1",
         "latest"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "s390x": {
+          "Architecture": "s390x",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6a281cfd65917e30ce60ab1398cf98e1e661c124",
+      "Directory": "1.27/trixie",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.27.5-bookworm",
+        "1.27-bookworm",
+        "1-bookworm",
+        "bookworm"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6a281cfd65917e30ce60ab1398cf98e1e661c124",
+      "Directory": "1.27/bookworm",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.27.5-alpine3.25",
+        "1.27-alpine3.25",
+        "1-alpine3.25",
+        "alpine3.25",
+        "1.27.5-alpine",
+        "1.27-alpine",
+        "1-alpine",
+        "alpine"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v6": {
+          "Architecture": "arm32v6",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "s390x": {
+          "Architecture": "s390x",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6a281cfd65917e30ce60ab1398cf98e1e661c124",
+      "Directory": "1.27/alpine3.25",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.27.5-alpine3.24",
+        "1.27-alpine3.24",
+        "1-alpine3.24",
+        "alpine3.24"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v6": {
+          "Architecture": "arm32v6",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "s390x": {
+          "Architecture": "s390x",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6a281cfd65917e30ce60ab1398cf98e1e661c124",
+      "Directory": "1.27/alpine3.24",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.27.5-windowsservercore-ltsc2025",
+        "1.27-windowsservercore-ltsc2025",
+        "1-windowsservercore-ltsc2025",
+        "windowsservercore-ltsc2025",
+        "1.27.5-windowsservercore",
+        "1.27-windowsservercore",
+        "1-windowsservercore",
+        "windowsservercore"
+      ],
+      "Architectures": {
+        "windows-amd64": {
+          "Architecture": "windows-amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6a281cfd65917e30ce60ab1398cf98e1e661c124",
+      "Directory": "1.27/windows/windowsservercore-ltsc2025",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.27.5-windowsservercore-ltsc2022",
+        "1.27-windowsservercore-ltsc2022",
+        "1-windowsservercore-ltsc2022",
+        "windowsservercore-ltsc2022"
+      ],
+      "Architectures": {
+        "windows-amd64": {
+          "Architecture": "windows-amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6a281cfd65917e30ce60ab1398cf98e1e661c124",
+      "Directory": "1.27/windows/windowsservercore-ltsc2022",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.27.5-nanoserver-ltsc2025",
+        "1.27-nanoserver-ltsc2025",
+        "1-nanoserver-ltsc2025",
+        "nanoserver-ltsc2025",
+        "1.27.5-nanoserver",
+        "1.27-nanoserver",
+        "1-nanoserver",
+        "nanoserver"
+      ],
+      "Architectures": {
+        "windows-amd64": {
+          "Architecture": "windows-amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6a281cfd65917e30ce60ab1398cf98e1e661c124",
+      "Directory": "1.27/windows/nanoserver-ltsc2025",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.27.5-nanoserver-ltsc2022",
+        "1.27-nanoserver-ltsc2022",
+        "1-nanoserver-ltsc2022",
+        "nanoserver-ltsc2022"
+      ],
+      "Architectures": {
+        "windows-amd64": {
+          "Architecture": "windows-amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6a281cfd65917e30ce60ab1398cf98e1e661c124",
+      "Directory": "1.27/windows/nanoserver-ltsc2022",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.26.12-trixie",
+        "1.26-trixie",
+        "1.26.12",
+        "1.26"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "s390x": {
+          "Architecture": "s390x",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "48a094b4d0fdcaec4e1333870d450c60f09773bb",
+      "Directory": "1.26/trixie",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.26.12-bookworm",
+        "1.26-bookworm"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "48a094b4d0fdcaec4e1333870d450c60f09773bb",
+      "Directory": "1.26/bookworm",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.26.12-alpine3.25",
+        "1.26-alpine3.25",
+        "1.26.12-alpine",
+        "1.26-alpine"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v6": {
+          "Architecture": "arm32v6",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "s390x": {
+          "Architecture": "s390x",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "48a094b4d0fdcaec4e1333870d450c60f09773bb",
+      "Directory": "1.26/alpine3.25",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.26.12-alpine3.24",
+        "1.26-alpine3.24"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v6": {
+          "Architecture": "arm32v6",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "s390x": {
+          "Architecture": "s390x",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "48a094b4d0fdcaec4e1333870d450c60f09773bb",
+      "Directory": "1.26/alpine3.24",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.26.12-windowsservercore-ltsc2025",
+        "1.26-windowsservercore-ltsc2025",
+        "1.26.12-windowsservercore",
+        "1.26-windowsservercore"
+      ],
+      "Architectures": {
+        "windows-amd64": {
+          "Architecture": "windows-amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "48a094b4d0fdcaec4e1333870d450c60f09773bb",
+      "Directory": "1.26/windows/windowsservercore-ltsc2025",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.26.12-windowsservercore-ltsc2022",
+        "1.26-windowsservercore-ltsc2022"
+      ],
+      "Architectures": {
+        "windows-amd64": {
+          "Architecture": "windows-amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "48a094b4d0fdcaec4e1333870d450c60f09773bb",
+      "Directory": "1.26/windows/windowsservercore-ltsc2022",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.26.12-nanoserver-ltsc2025",
+        "1.26-nanoserver-ltsc2025",
+        "1.26.12-nanoserver",
+        "1.26-nanoserver"
+      ],
+      "Architectures": {
+        "windows-amd64": {
+          "Architecture": "windows-amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "48a094b4d0fdcaec4e1333870d450c60f09773bb",
+      "Directory": "1.26/windows/nanoserver-ltsc2025",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.26.12-nanoserver-ltsc2022",
+        "1.26-nanoserver-ltsc2022"
+      ],
+      "Architectures": {
+        "windows-amd64": {
+          "Architecture": "windows-amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "48a094b4d0fdcaec4e1333870d450c60f09773bb",
+      "Directory": "1.26/windows/nanoserver-ltsc2022",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "tip-20261206-trixie",
+        "tip-trixie",
+        "tip-20261206",
+        "tip"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "s390x": {
+          "Architecture": "s390x",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "52f3fcb39f98af7e1689b0b034d350f3d10a2030",
+      "Directory": "tip/trixie",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "tip-20261206-bookworm",
+        "tip-bookworm"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "52f3fcb39f98af7e1689b0b034d350f3d10a2030",
+      "Directory": "tip/bookworm",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "tip-20261206-alpine3.25",
+        "tip-alpine3.25",
+        "tip-20261206-alpine",
+        "tip-alpine"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v6": {
+          "Architecture": "arm32v6",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "s390x": {
+          "Architecture": "s390x",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "52f3fcb39f98af7e1689b0b034d350f3d10a2030",
+      "Directory": "tip/alpine3.25",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "tip-20261206-alpine3.24",
+        "tip-alpine3.24"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v6": {
+          "Architecture": "arm32v6",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm32v7": {
+          "Architecture": "arm32v7",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "s390x": {
+          "Architecture": "s390x",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "52f3fcb39f98af7e1689b0b034d350f3d10a2030",
+      "Directory": "tip/alpine3.24",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1.27.4-trixie",
+        "1.27.4"
       ],
       "Architectures": {
         "amd64": {
@@ -5134,10 +6071,7 @@
     },
     {
       "Tags": [
-        "1.27.4-bookworm",
-        "1.27-bookworm",
-        "1-bookworm",
-        "bookworm"
+        "1.27.4-bookworm"
       ],
       "Architectures": {
         "amd64": {
@@ -5183,13 +6117,7 @@
     {
       "Tags": [
         "1.27.4-alpine3.24",
-        "1.27-alpine3.24",
-        "1-alpine3.24",
-        "alpine3.24",
-        "1.27.4-alpine",
-        "1.27-alpine",
-        "1-alpine",
-        "alpine"
+        "1.27.4-alpine"
       ],
       "Architectures": {
         "amd64": {
@@ -5325,13 +6253,7 @@
     {
       "Tags": [
         "1.27.4-windowsservercore-ltsc2025",
-        "1.27-windowsservercore-ltsc2025",
-        "1-windowsservercore-ltsc2025",
-        "windowsservercore-ltsc2025",
-        "1.27.4-windowsservercore",
-        "1.27-windowsservercore",
-        "1-windowsservercore",
-        "windowsservercore"
+        "1.27.4-windowsservercore"
       ],
       "Architectures": {
         "windows-amd64": {
@@ -5348,10 +6270,7 @@
     },
     {
       "Tags": [
-        "1.27.4-windowsservercore-ltsc2022",
-        "1.27-windowsservercore-ltsc2022",
-        "1-windowsservercore-ltsc2022",
-        "windowsservercore-ltsc2022"
+        "1.27.4-windowsservercore-ltsc2022"
       ],
       "Architectures": {
         "windows-amd64": {
@@ -5369,13 +6288,7 @@
     {
       "Tags": [
         "1.27.4-nanoserver-ltsc2025",
-        "1.27-nanoserver-ltsc2025",
-        "1-nanoserver-ltsc2025",
-        "nanoserver-ltsc2025",
-        "1.27.4-nanoserver",
-        "1.27-nanoserver",
-        "1-nanoserver",
-        "nanoserver"
+        "1.27.4-nanoserver"
       ],
       "Architectures": {
         "windows-amd64": {
@@ -5392,10 +6305,7 @@
     },
     {
       "Tags": [
-        "1.27.4-nanoserver-ltsc2022",
-        "1.27-nanoserver-ltsc2022",
-        "1-nanoserver-ltsc2022",
-        "nanoserver-ltsc2022"
+        "1.27.4-nanoserver-ltsc2022"
       ],
       "Architectures": {
         "windows-amd64": {
@@ -5413,9 +6323,7 @@
     {
       "Tags": [
         "1.26.11-trixie",
-        "1.26-trixie",
-        "1.26.11",
-        "1.26"
+        "1.26.11"
       ],
       "Architectures": {
         "amd64": {
@@ -5474,8 +6382,7 @@
     },
     {
       "Tags": [
-        "1.26.11-bookworm",
-        "1.26-bookworm"
+        "1.26.11-bookworm"
       ],
       "Architectures": {
         "amd64": {
@@ -5521,9 +6428,7 @@
     {
       "Tags": [
         "1.26.11-alpine3.24",
-        "1.26-alpine3.24",
-        "1.26.11-alpine",
-        "1.26-alpine"
+        "1.26.11-alpine"
       ],
       "Architectures": {
         "amd64": {
@@ -5657,9 +6562,7 @@
     {
       "Tags": [
         "1.26.11-windowsservercore-ltsc2025",
-        "1.26-windowsservercore-ltsc2025",
-        "1.26.11-windowsservercore",
-        "1.26-windowsservercore"
+        "1.26.11-windowsservercore"
       ],
       "Architectures": {
         "windows-amd64": {
@@ -5676,8 +6579,7 @@
     },
     {
       "Tags": [
-        "1.26.11-windowsservercore-ltsc2022",
-        "1.26-windowsservercore-ltsc2022"
+        "1.26.11-windowsservercore-ltsc2022"
       ],
       "Architectures": {
         "windows-amd64": {
@@ -5695,9 +6597,7 @@
     {
       "Tags": [
         "1.26.11-nanoserver-ltsc2025",
-        "1.26-nanoserver-ltsc2025",
-        "1.26.11-nanoserver",
-        "1.26-nanoserver"
+        "1.26.11-nanoserver"
       ],
       "Architectures": {
         "windows-amd64": {
@@ -5714,8 +6614,7 @@
     },
     {
       "Tags": [
-        "1.26.11-nanoserver-ltsc2022",
-        "1.26-nanoserver-ltsc2022"
+        "1.26.11-nanoserver-ltsc2022"
       ],
       "Architectures": {
         "windows-amd64": {
@@ -5733,9 +6632,7 @@
     {
       "Tags": [
         "tip-20261127-trixie",
-        "tip-trixie",
-        "tip-20261127",
-        "tip"
+        "tip-20261127"
       ],
       "Architectures": {
         "amd64": {
@@ -5794,8 +6691,7 @@
     },
     {
       "Tags": [
-        "tip-20261127-bookworm",
-        "tip-bookworm"
+        "tip-20261127-bookworm"
       ],
       "Architectures": {
         "amd64": {
@@ -5841,9 +6737,7 @@
     {
       "Tags": [
         "tip-20261127-alpine3.24",
-        "tip-alpine3.24",
-        "tip-20261127-alpine",
-        "tip-alpine"
+        "tip-20261127-alpine"
       ],
       "Architectures": {
         "amd64": {

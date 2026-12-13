@@ -19,6 +19,7 @@
     "1-alpine3.22": {},
     "1-alpine3.23": {},
     "1-alpine3.24": {},
+    "1-alpine3.25": {},
     "1-bookworm": {},
     "1-bullseye": {},
     "1-buster": {},
@@ -38,6 +39,7 @@
     "1.100-alpine3.22": {},
     "1.100-alpine3.23": {},
     "1.100-alpine3.24": {},
+    "1.100-alpine3.25": {},
     "1.100-bookworm": {},
     "1.100-slim": {},
     "1.100-slim-bookworm": {},
@@ -60,6 +62,7 @@
     "1.100.1-alpine3.22": {},
     "1.100.1-alpine3.23": {},
     "1.100.1-alpine3.24": {},
+    "1.100.1-alpine3.25": {},
     "1.100.1-bookworm": {},
     "1.100.1-slim": {},
     "1.100.1-slim-bookworm": {},
@@ -1832,6 +1835,7 @@
     "alpine3.22": {},
     "alpine3.23": {},
     "alpine3.24": {},
+    "alpine3.25": {},
     "bookworm": {},
     "bullseye": {},
     "buster": {},
@@ -1892,8 +1896,8 @@
           "File": ""
         }
       },
-      "GitCommit": "628f444a067a4b097a8a1e720652bf3d0b5b22c5",
-      "Directory": "stable/bookworm",
+      "GitCommit": "767376be756b6c70b811b0f306ad4bd921cce2fd",
+      "Directory": "stable/debian/12",
       "File": ""
     },
     {
@@ -1940,8 +1944,8 @@
           "File": ""
         }
       },
-      "GitCommit": "628f444a067a4b097a8a1e720652bf3d0b5b22c5",
-      "Directory": "stable/bookworm/slim",
+      "GitCommit": "767376be756b6c70b811b0f306ad4bd921cce2fd",
+      "Directory": "stable/debian/12/slim",
       "File": ""
     },
     {
@@ -2006,8 +2010,8 @@
           "File": ""
         }
       },
-      "GitCommit": "628f444a067a4b097a8a1e720652bf3d0b5b22c5",
-      "Directory": "stable/trixie",
+      "GitCommit": "767376be756b6c70b811b0f306ad4bd921cce2fd",
+      "Directory": "stable/debian/13",
       "File": ""
     },
     {
@@ -2072,8 +2076,176 @@
           "File": ""
         }
       },
-      "GitCommit": "628f444a067a4b097a8a1e720652bf3d0b5b22c5",
-      "Directory": "stable/trixie/slim",
+      "GitCommit": "767376be756b6c70b811b0f306ad4bd921cce2fd",
+      "Directory": "stable/debian/13/slim",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1-alpine3.22",
+        "1.100-alpine3.22",
+        "1.100.1-alpine3.22",
+        "alpine3.22"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "9c357dd04f8bed6628af41a487303e94f323d34b",
+      "Directory": "stable/alpine/3.22",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1-alpine3.23",
+        "1.100-alpine3.23",
+        "1.100.1-alpine3.23",
+        "alpine3.23"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "9c357dd04f8bed6628af41a487303e94f323d34b",
+      "Directory": "stable/alpine/3.23",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1-alpine3.24",
+        "1.100-alpine3.24",
+        "1.100.1-alpine3.24",
+        "alpine3.24"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "9c357dd04f8bed6628af41a487303e94f323d34b",
+      "Directory": "stable/alpine/3.24",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "1-alpine3.25",
+        "1.100-alpine3.25",
+        "1.100.1-alpine3.25",
+        "alpine3.25",
+        "1-alpine",
+        "1.100-alpine",
+        "1.100.1-alpine",
+        "alpine"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "ppc64le": {
+          "Architecture": "ppc64le",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "riscv64": {
+          "Architecture": "riscv64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "9c357dd04f8bed6628af41a487303e94f323d34b",
+      "Directory": "stable/alpine/3.25",
       "File": ""
     },
     {
@@ -2115,133 +2287,6 @@
       },
       "GitCommit": "628f444a067a4b097a8a1e720652bf3d0b5b22c5",
       "Directory": "stable/alpine3.21",
-      "File": ""
-    },
-    {
-      "Tags": [
-        "1-alpine3.22",
-        "1.100-alpine3.22",
-        "1.100.1-alpine3.22",
-        "alpine3.22"
-      ],
-      "Architectures": {
-        "amd64": {
-          "Architecture": "amd64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm64v8": {
-          "Architecture": "arm64v8",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "ppc64le": {
-          "Architecture": "ppc64le",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "riscv64": {
-          "Architecture": "riscv64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        }
-      },
-      "GitCommit": "628f444a067a4b097a8a1e720652bf3d0b5b22c5",
-      "Directory": "stable/alpine3.22",
-      "File": ""
-    },
-    {
-      "Tags": [
-        "1-alpine3.23",
-        "1.100-alpine3.23",
-        "1.100.1-alpine3.23",
-        "alpine3.23"
-      ],
-      "Architectures": {
-        "amd64": {
-          "Architecture": "amd64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm64v8": {
-          "Architecture": "arm64v8",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "ppc64le": {
-          "Architecture": "ppc64le",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "riscv64": {
-          "Architecture": "riscv64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        }
-      },
-      "GitCommit": "628f444a067a4b097a8a1e720652bf3d0b5b22c5",
-      "Directory": "stable/alpine3.23",
-      "File": ""
-    },
-    {
-      "Tags": [
-        "1-alpine3.24",
-        "1.100-alpine3.24",
-        "1.100.1-alpine3.24",
-        "alpine3.24",
-        "1-alpine",
-        "1.100-alpine",
-        "1.100.1-alpine",
-        "alpine"
-      ],
-      "Architectures": {
-        "amd64": {
-          "Architecture": "amd64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm64v8": {
-          "Architecture": "arm64v8",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "ppc64le": {
-          "Architecture": "ppc64le",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "riscv64": {
-          "Architecture": "riscv64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        }
-      },
-      "GitCommit": "628f444a067a4b097a8a1e720652bf3d0b5b22c5",
-      "Directory": "stable/alpine3.24",
       "File": ""
     },
     {

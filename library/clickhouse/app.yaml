@@ -12,14 +12,129 @@ Blocks:
       File: ""
       GitCommit: ""
       GitFetch: ""
-  Directory: server/26.11.9.22
+  Directory: server/26.11.16.15
   File: Dockerfile.ubuntu
-  GitCommit: 615555bf6e385ba76a038ebca516506aad5a7e69
+  GitCommit: f145ac3e33623e4040850e6ce121e01f042f940f
   Tags:
   - latest
   - jammy
   - "26.11"
   - 26.11-jammy
+  - 26.11.16
+  - 26.11.16-jammy
+  - 26.11.16.15
+  - 26.11.16.15-jammy
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: server/26.10.27.16
+  File: Dockerfile.ubuntu
+  GitCommit: f145ac3e33623e4040850e6ce121e01f042f940f
+  Tags:
+  - "26.10"
+  - 26.10-jammy
+  - 26.10.27
+  - 26.10.27-jammy
+  - 26.10.27.16
+  - 26.10.27.16-jammy
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: server/26.9.52.10
+  File: Dockerfile.ubuntu
+  GitCommit: f145ac3e33623e4040850e6ce121e01f042f940f
+  Tags:
+  - "26.9"
+  - 26.9-jammy
+  - 26.9.52
+  - 26.9.52-jammy
+  - 26.9.52.10
+  - 26.9.52.10-jammy
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: server/26.8.61.11
+  File: Dockerfile.ubuntu
+  GitCommit: f145ac3e33623e4040850e6ce121e01f042f940f
+  Tags:
+  - lts
+  - lts-jammy
+  - "26.8"
+  - 26.8-jammy
+  - 26.8.61
+  - 26.8.61-jammy
+  - 26.8.61.11
+  - 26.8.61.11-jammy
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: server/26.3.77.6
+  File: Dockerfile.ubuntu
+  GitCommit: f145ac3e33623e4040850e6ce121e01f042f940f
+  Tags:
+  - "26.3"
+  - 26.3-jammy
+  - 26.3.77
+  - 26.3.77-jammy
+  - 26.3.77.6
+  - 26.3.77.6-jammy
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: server/26.11.9.22
+  File: Dockerfile.ubuntu
+  GitCommit: 615555bf6e385ba76a038ebca516506aad5a7e69
+  Tags:
   - 26.11.9
   - 26.11.9-jammy
   - 26.11.9.22
@@ -41,8 +156,6 @@ Blocks:
   File: Dockerfile.ubuntu
   GitCommit: 615555bf6e385ba76a038ebca516506aad5a7e69
   Tags:
-  - "26.10"
-  - 26.10-jammy
   - 26.10.20
   - 26.10.20-jammy
   - 26.10.20.19
@@ -64,8 +177,6 @@ Blocks:
   File: Dockerfile.ubuntu
   GitCommit: 615555bf6e385ba76a038ebca516506aad5a7e69
   Tags:
-  - "26.9"
-  - 26.9-jammy
   - 26.9.45
   - 26.9.45-jammy
   - 26.9.45.22
@@ -87,37 +198,10 @@ Blocks:
   File: Dockerfile.ubuntu
   GitCommit: 615555bf6e385ba76a038ebca516506aad5a7e69
   Tags:
-  - lts
-  - lts-jammy
-  - "26.8"
-  - 26.8-jammy
   - 26.8.54
   - 26.8.54-jammy
   - 26.8.54.12
   - 26.8.54.12-jammy
-- Architectures:
-    amd64:
-      Architecture: amd64
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-    arm64v8:
-      Architecture: arm64v8
-      Directory: ""
-      File: ""
-      GitCommit: ""
-      GitFetch: ""
-  Directory: server/26.3.77.6
-  File: Dockerfile.ubuntu
-  GitCommit: 615555bf6e385ba76a038ebca516506aad5a7e69
-  Tags:
-  - "26.3"
-  - 26.3-jammy
-  - 26.3.77
-  - 26.3.77-jammy
-  - 26.3.77.6
-  - 26.3.77.6-jammy
 - Architectures:
     amd64:
       Architecture: amd64
@@ -5138,6 +5222,10 @@ KnownTags:
   26.8.54-jammy: {}
   26.8.54.12: {}
   26.8.54.12-jammy: {}
+  26.8.61: {}
+  26.8.61-jammy: {}
+  26.8.61.11: {}
+  26.8.61.11-jammy: {}
   "26.9": {}
   26.9-jammy: {}
   26.9.2: {}
@@ -5176,6 +5264,10 @@ KnownTags:
   26.9.45-jammy: {}
   26.9.45.22: {}
   26.9.45.22-jammy: {}
+  26.9.52: {}
+  26.9.52-jammy: {}
+  26.9.52.10: {}
+  26.9.52.10-jammy: {}
   "26.10": {}
   26.10-jammy: {}
   26.10.3: {}
@@ -5194,6 +5286,10 @@ KnownTags:
   26.10.20-jammy: {}
   26.10.20.19: {}
   26.10.20.19-jammy: {}
+  26.10.27: {}
+  26.10.27-jammy: {}
+  26.10.27.16: {}
+  26.10.27.16-jammy: {}
   "26.11": {}
   26.11-jammy: {}
   26.11.3: {}
@@ -5204,6 +5300,10 @@ KnownTags:
   26.11.9-jammy: {}
   26.11.9.22: {}
   26.11.9.22-jammy: {}
+  26.11.16: {}
+  26.11.16-jammy: {}
+  26.11.16.15: {}
+  26.11.16.15-jammy: {}
   focal: {}
   focal-lts: {}
   jammy: {}

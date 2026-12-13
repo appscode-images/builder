@@ -2,12 +2,12 @@ Blocks:
 - Architectures: null
   Directory: percona-server-9.x
   File: Dockerfile-dockerhub
-  GitCommit: 91391598878bb16a47a2655147cb85878858ca36
+  GitCommit: 552e990ea9a77115b02d0d9252e9ff70fa12fce6
   Tags:
-  - 9.7.2-3
+  - 9.7.4-4
   - "9.7"
   - "9"
-  - ps-9.7.2-3
+  - ps-9.7.4-4
   - ps-9.7
   - ps-9
 - Architectures: null
@@ -52,6 +52,13 @@ Blocks:
   Tags:
   - psmdb-6.0.29
   - psmdb-6.0
+- Architectures: null
+  Directory: percona-server-9.x
+  File: Dockerfile-dockerhub
+  GitCommit: 91391598878bb16a47a2655147cb85878858ca36
+  Tags:
+  - 9.7.2-3
+  - ps-9.7.2-3
 - Architectures: null
   Directory: percona-server-9.x
   File: Dockerfile-dockerhub
@@ -1645,6 +1652,7 @@ KnownTags:
   "9.7": {}
   9.7.2-2: {}
   9.7.2-3: {}
+  9.7.4-4: {}
   centos: {}
   jessie: {}
   latest: {}
@@ -1712,6 +1720,7 @@ KnownTags:
   ps-9.7: {}
   ps-9.7.2-2: {}
   ps-9.7.2-3: {}
+  ps-9.7.4-4: {}
   psmdb-3.6: {}
   psmdb-3.6.8: {}
   psmdb-3.6.10: {}
