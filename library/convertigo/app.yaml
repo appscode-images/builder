@@ -14,11 +14,29 @@ Blocks:
       GitFetch: ""
   Directory: docker/default
   File: ""
+  GitCommit: b2ac3e79bdf8f5c80fd7ff04e048668222acfe3e
+  Tags:
+  - 8.4.9
+  - "8.4"
+  - latest
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: docker/default
+  File: ""
   GitCommit: 71c99d2c6d2dcf7f622875f08e348cf3c7b19208
   Tags:
   - 8.4.8
-  - "8.4"
-  - latest
 - Architectures:
     amd64:
       Architecture: amd64
@@ -1821,6 +1839,7 @@ KnownTags:
   8.4.6: {}
   8.4.7: {}
   8.4.8: {}
+  8.4.9: {}
   aks: {}
   alpine: {}
   latest: {}

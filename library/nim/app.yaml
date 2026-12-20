@@ -6,17 +6,29 @@ Blocks:
       File: ""
       GitCommit: ""
       GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
     i386:
       Architecture: i386
       Directory: ""
       File: ""
       GitCommit: ""
       GitFetch: ""
-  Directory: dockerfiles/2.4.0
+  Directory: dockerfiles/2.4.4
   File: ""
-  GitCommit: af310b49a97b13145fbc0aa0875d23788f88e4ee
+  GitCommit: d1f3b9fe98acf49a58bd15467845356aa0f8c41d
   Tags:
-  - 2.4.0
+  - 2.4.4
   - "2.4"
   - "2"
   - latest
@@ -45,12 +57,60 @@ Blocks:
       File: ""
       GitCommit: ""
       GitFetch: ""
+  Directory: dockerfiles/2.4.2
+  File: ""
+  GitCommit: d1f3b9fe98acf49a58bd15467845356aa0f8c41d
+  Tags:
+  - 2.4.2
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
   Directory: dockerfiles/2.2.14
   File: ""
-  GitCommit: af310b49a97b13145fbc0aa0875d23788f88e4ee
+  GitCommit: d1f3b9fe98acf49a58bd15467845356aa0f8c41d
   Tags:
   - 2.2.14
   - "2.2"
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: dockerfiles/2.4.0
+  File: ""
+  GitCommit: af310b49a97b13145fbc0aa0875d23788f88e4ee
+  Tags:
+  - 2.4.0
 - Architectures:
     amd64:
       Architecture: amd64
@@ -519,5 +579,7 @@ KnownTags:
   2.2.14: {}
   "2.4": {}
   2.4.0: {}
+  2.4.2: {}
+  2.4.4: {}
   latest: {}
 Name: nim

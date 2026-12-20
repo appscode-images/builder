@@ -12,13 +12,31 @@ Blocks:
       File: ""
       GitCommit: ""
       GitFetch: ""
+  Directory: alpine/3.12.15
+  File: ""
+  GitCommit: b638b2b5f5f529d39d05cbc01bce27faa5eaccb9
+  Tags:
+  - "3.12"
+  - 3.12.15
+  - latest
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
   Directory: alpine/3.12.14
   File: ""
   GitCommit: a8181d007b69baf39dac47de6cfe7b5be73bc81d
   Tags:
-  - "3.12"
   - 3.12.14
-  - latest
 - Architectures:
     amd64:
       Architecture: amd64
@@ -1530,5 +1548,6 @@ KnownTags:
   3.12.12: {}
   3.12.13: {}
   3.12.14: {}
+  3.12.15: {}
   latest: {}
 Name: arangodb

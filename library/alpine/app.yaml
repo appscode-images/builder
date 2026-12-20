@@ -105,9 +105,9 @@ Blocks:
       GitFetch: ""
   Directory: ""
   File: ""
-  GitCommit: a44d922fb68c01218a7bf6367a8b32b7099acfa9
+  GitCommit: 147b9428e1d7883705f06daa898840309583b54e
   Tags:
-  - 3.25.0
+  - 3.25.1
   - "3.25"
   - "3"
   - latest
@@ -276,6 +276,60 @@ Blocks:
   Tags:
   - 3.22.8
   - "3.22"
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: x86_64/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: armhf/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: armv7/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: aarch64/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: x86/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    ppc64le:
+      Architecture: ppc64le
+      Directory: ppc64le/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    riscv64:
+      Architecture: riscv64
+      Directory: riscv64/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    s390x:
+      Architecture: s390x
+      Directory: s390x/
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: ""
+  File: ""
+  GitCommit: a44d922fb68c01218a7bf6367a8b32b7099acfa9
+  Tags:
+  - 3.25.0
 - Architectures:
     amd64:
       Architecture: amd64
@@ -10480,6 +10534,7 @@ KnownTags:
   3.24.4: {}
   "3.25": {}
   3.25.0: {}
+  3.25.1: {}
   "20190228": {}
   "20190408": {}
   "20190508": {}
