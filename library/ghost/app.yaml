@@ -20,10 +20,10 @@ Blocks:
       GitFetch: ""
   Directory: 6/bookworm
   File: ""
-  GitCommit: ecef7c6dccadd1658135b7056ca0721142e14a6b
+  GitCommit: 99f4e2655feb231e78ab43692cba9da0eb8eb6fb
   Tags:
-  - 6.85.0-bookworm
-  - 6.85.0
+  - 6.85.1-bookworm
+  - 6.85.1
   - 6.85-bookworm
   - "6.85"
   - 6-bookworm
@@ -45,10 +45,10 @@ Blocks:
       GitFetch: ""
   Directory: 6/alpine3.24
   File: ""
-  GitCommit: ecef7c6dccadd1658135b7056ca0721142e14a6b
+  GitCommit: 99f4e2655feb231e78ab43692cba9da0eb8eb6fb
   Tags:
-  - 6.85.0-alpine3.24
-  - 6.85.0-alpine
+  - 6.85.1-alpine3.24
+  - 6.85.1-alpine
   - 6.85-alpine3.24
   - 6.85-alpine
   - 6-alpine3.24
@@ -70,10 +70,10 @@ Blocks:
       GitFetch: ""
   Directory: 6-next/trixie
   File: ""
-  GitCommit: ecef7c6dccadd1658135b7056ca0721142e14a6b
+  GitCommit: 99f4e2655feb231e78ab43692cba9da0eb8eb6fb
   Tags:
-  - 6.85.0-next-trixie
-  - 6.85.0-next
+  - 6.85.1-next-trixie
+  - 6.85.1-next
   - 6.85-next-trixie
   - 6.85-next
   - 6-next-trixie
@@ -95,16 +95,98 @@ Blocks:
       GitFetch: ""
   Directory: 6-next/alpine3.24
   File: ""
-  GitCommit: ecef7c6dccadd1658135b7056ca0721142e14a6b
+  GitCommit: 99f4e2655feb231e78ab43692cba9da0eb8eb6fb
   Tags:
-  - 6.85.0-next-alpine3.24
-  - 6.85.0-next-alpine
+  - 6.85.1-next-alpine3.24
+  - 6.85.1-next-alpine
   - 6.85-next-alpine3.24
   - 6.85-next-alpine
   - 6-next-alpine3.24
   - 6-next-alpine
   - next-alpine3.24
   - next-alpine
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 6/bookworm
+  File: ""
+  GitCommit: ecef7c6dccadd1658135b7056ca0721142e14a6b
+  Tags:
+  - 6.85.0-bookworm
+  - 6.85.0
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 6/alpine3.24
+  File: ""
+  GitCommit: ecef7c6dccadd1658135b7056ca0721142e14a6b
+  Tags:
+  - 6.85.0-alpine3.24
+  - 6.85.0-alpine
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 6-next/trixie
+  File: ""
+  GitCommit: ecef7c6dccadd1658135b7056ca0721142e14a6b
+  Tags:
+  - 6.85.0-next-trixie
+  - 6.85.0-next
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 6-next/alpine3.24
+  File: ""
+  GitCommit: ecef7c6dccadd1658135b7056ca0721142e14a6b
+  Tags:
+  - 6.85.0-next-alpine3.24
+  - 6.85.0-next-alpine
 - Architectures:
     amd64:
       Architecture: amd64
@@ -51995,6 +52077,14 @@ KnownTags:
   6.85.0-next-alpine: {}
   6.85.0-next-alpine3.24: {}
   6.85.0-next-trixie: {}
+  6.85.1: {}
+  6.85.1-alpine: {}
+  6.85.1-alpine3.24: {}
+  6.85.1-bookworm: {}
+  6.85.1-next: {}
+  6.85.1-next-alpine: {}
+  6.85.1-next-alpine3.24: {}
+  6.85.1-next-trixie: {}
   alpine: {}
   alpine3.22: {}
   alpine3.23: {}

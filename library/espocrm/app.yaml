@@ -32,13 +32,13 @@ Blocks:
       GitFetch: ""
   Directory: 10.0/apache
   File: ""
-  GitCommit: 0a44785a0d26361ac3903813a4f582696a5fee04
+  GitCommit: 7b1a8f18c893fc5be5ed83e9985173cf08706cef
   Tags:
-  - 10.0.13-apache
-  - 10.0.13-apache-trixie
+  - 10.0.14-apache
+  - 10.0.14-apache-trixie
   - 10.0-apache
   - 10.0-apache-trixie
-  - 10.0.13
+  - 10.0.14
   - "10.0"
 - Architectures:
     amd64:
@@ -73,10 +73,10 @@ Blocks:
       GitFetch: ""
   Directory: 10.0/fpm
   File: ""
-  GitCommit: 0a44785a0d26361ac3903813a4f582696a5fee04
+  GitCommit: 7b1a8f18c893fc5be5ed83e9985173cf08706cef
   Tags:
-  - 10.0.13-fpm
-  - 10.0.13-fpm-trixie
+  - 10.0.14-fpm
+  - 10.0.14-fpm-trixie
   - 10.0-fpm
   - 10.0-fpm-trixie
 - Architectures:
@@ -112,10 +112,10 @@ Blocks:
       GitFetch: ""
   Directory: 10.0/fpm-alpine
   File: ""
-  GitCommit: 1b2a598315f1b06e5193c99560042375c0ceeb51
+  GitCommit: 7b1a8f18c893fc5be5ed83e9985173cf08706cef
   Tags:
-  - 10.0.13-fpm-alpine
-  - 10.0.13-fpm-alpine3.25
+  - 10.0.14-fpm-alpine
+  - 10.0.14-fpm-alpine3.25
   - 10.0-fpm-alpine
   - 10.0-fpm-alpine3.25
 - Architectures:
@@ -151,17 +151,17 @@ Blocks:
       GitFetch: ""
   Directory: 10.1/apache
   File: ""
-  GitCommit: 49894c23e7a294dcceff8da5909dbf388ebb2f37
+  GitCommit: 7b1a8f18c893fc5be5ed83e9985173cf08706cef
   Tags:
-  - 10.1.7-apache
-  - 10.1.7-apache-trixie
+  - 10.1.9-apache
+  - 10.1.9-apache-trixie
   - 10.1-apache
   - 10.1-apache-trixie
   - 10-apache
   - 10-apache-trixie
   - apache
   - apache-trixie
-  - 10.1.7
+  - 10.1.9
   - "10.1"
   - "10"
   - latest
@@ -198,10 +198,10 @@ Blocks:
       GitFetch: ""
   Directory: 10.1/fpm
   File: ""
-  GitCommit: 49894c23e7a294dcceff8da5909dbf388ebb2f37
+  GitCommit: 7b1a8f18c893fc5be5ed83e9985173cf08706cef
   Tags:
-  - 10.1.7-fpm
-  - 10.1.7-fpm-trixie
+  - 10.1.9-fpm
+  - 10.1.9-fpm-trixie
   - 10.1-fpm
   - 10.1-fpm-trixie
   - 10-fpm
@@ -241,16 +241,352 @@ Blocks:
       GitFetch: ""
   Directory: 10.1/fpm-alpine
   File: ""
-  GitCommit: 49894c23e7a294dcceff8da5909dbf388ebb2f37
+  GitCommit: 7b1a8f18c893fc5be5ed83e9985173cf08706cef
   Tags:
-  - 10.1.7-fpm-alpine
-  - 10.1.7-fpm-alpine3.25
+  - 10.1.9-fpm-alpine
+  - 10.1.9-fpm-alpine3.25
   - 10.1-fpm-alpine
   - 10.1-fpm-alpine3.25
   - 10-fpm-alpine
   - 10-fpm-alpine3.25
   - fpm-alpine
   - fpm-alpine3.25
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v5:
+      Architecture: arm32v5
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 10.0/apache
+  File: ""
+  GitCommit: 0a44785a0d26361ac3903813a4f582696a5fee04
+  Tags:
+  - 10.0.13-apache
+  - 10.0.13-apache-trixie
+  - 10.0.13
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v5:
+      Architecture: arm32v5
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 10.0/fpm
+  File: ""
+  GitCommit: 0a44785a0d26361ac3903813a4f582696a5fee04
+  Tags:
+  - 10.0.13-fpm
+  - 10.0.13-fpm-trixie
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 10.0/fpm-alpine
+  File: ""
+  GitCommit: 1b2a598315f1b06e5193c99560042375c0ceeb51
+  Tags:
+  - 10.0.13-fpm-alpine
+  - 10.0.13-fpm-alpine3.25
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v5:
+      Architecture: arm32v5
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 10.1/apache
+  File: ""
+  GitCommit: 41a18151bf7e1ee564d84a572b7d3a693ba8477c
+  Tags:
+  - 10.1.8-apache
+  - 10.1.8-apache-trixie
+  - 10.1.8
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v5:
+      Architecture: arm32v5
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 10.1/fpm
+  File: ""
+  GitCommit: 41a18151bf7e1ee564d84a572b7d3a693ba8477c
+  Tags:
+  - 10.1.8-fpm
+  - 10.1.8-fpm-trixie
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 10.1/fpm-alpine
+  File: ""
+  GitCommit: 41a18151bf7e1ee564d84a572b7d3a693ba8477c
+  Tags:
+  - 10.1.8-fpm-alpine
+  - 10.1.8-fpm-alpine3.25
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v5:
+      Architecture: arm32v5
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 10.1/apache
+  File: ""
+  GitCommit: 49894c23e7a294dcceff8da5909dbf388ebb2f37
+  Tags:
+  - 10.1.7-apache
+  - 10.1.7-apache-trixie
+  - 10.1.7
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v5:
+      Architecture: arm32v5
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 10.1/fpm
+  File: ""
+  GitCommit: 49894c23e7a294dcceff8da5909dbf388ebb2f37
+  Tags:
+  - 10.1.7-fpm
+  - 10.1.7-fpm-trixie
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v6:
+      Architecture: arm32v6
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm32v7:
+      Architecture: arm32v7
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    i386:
+      Architecture: i386
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 10.1/fpm-alpine
+  File: ""
+  GitCommit: 49894c23e7a294dcceff8da5909dbf388ebb2f37
+  Tags:
+  - 10.1.7-fpm-alpine
+  - 10.1.7-fpm-alpine3.25
 - Architectures:
     amd64:
       Architecture: amd64
@@ -1785,6 +2121,13 @@ KnownTags:
   10.0.13-fpm-alpine: {}
   10.0.13-fpm-alpine3.25: {}
   10.0.13-fpm-trixie: {}
+  10.0.14: {}
+  10.0.14-apache: {}
+  10.0.14-apache-trixie: {}
+  10.0.14-fpm: {}
+  10.0.14-fpm-alpine: {}
+  10.0.14-fpm-alpine3.25: {}
+  10.0.14-fpm-trixie: {}
   "10.1": {}
   10.1-apache: {}
   10.1-apache-trixie: {}
@@ -1842,6 +2185,20 @@ KnownTags:
   10.1.7-fpm-alpine: {}
   10.1.7-fpm-alpine3.25: {}
   10.1.7-fpm-trixie: {}
+  10.1.8: {}
+  10.1.8-apache: {}
+  10.1.8-apache-trixie: {}
+  10.1.8-fpm: {}
+  10.1.8-fpm-alpine: {}
+  10.1.8-fpm-alpine3.25: {}
+  10.1.8-fpm-trixie: {}
+  10.1.9: {}
+  10.1.9-apache: {}
+  10.1.9-apache-trixie: {}
+  10.1.9-fpm: {}
+  10.1.9-fpm-alpine: {}
+  10.1.9-fpm-alpine3.25: {}
+  10.1.9-fpm-trixie: {}
   apache: {}
   apache-trixie: {}
   fpm: {}

@@ -217,13 +217,72 @@ Blocks:
       GitFetch: ""
   Directory: 16/mysql-tomcat
   File: ""
-  GitCommit: bbe121aa2b2bef51d89f9bd687a3624cf54ef390
+  GitCommit: e9129cd5f655f976203ac2029cca5b32965369dc
   Tags:
   - "16"
   - "16.10"
-  - 16.10.20
+  - 16.10.21
   - 16-mysql-tomcat
   - 16.10-mysql-tomcat
+  - 16.10.21-mysql-tomcat
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 16/postgres-tomcat
+  File: ""
+  GitCommit: e9129cd5f655f976203ac2029cca5b32965369dc
+  Tags:
+  - 16-postgres-tomcat
+  - 16.10-postgres-tomcat
+  - 16.10.21-postgres-tomcat
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 16/mariadb-tomcat
+  File: ""
+  GitCommit: e9129cd5f655f976203ac2029cca5b32965369dc
+  Tags:
+  - 16-mariadb-tomcat
+  - 16.10-mariadb-tomcat
+  - 16.10.21-mariadb-tomcat
+- Architectures:
+    amd64:
+      Architecture: amd64
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+    arm64v8:
+      Architecture: arm64v8
+      Directory: ""
+      File: ""
+      GitCommit: ""
+      GitFetch: ""
+  Directory: 16/mysql-tomcat
+  File: ""
+  GitCommit: bbe121aa2b2bef51d89f9bd687a3624cf54ef390
+  Tags:
+  - 16.10.20
   - 16.10.20-mysql-tomcat
 - Architectures:
     amd64:
@@ -242,8 +301,6 @@ Blocks:
   File: ""
   GitCommit: bbe121aa2b2bef51d89f9bd687a3624cf54ef390
   Tags:
-  - 16-postgres-tomcat
-  - 16.10-postgres-tomcat
   - 16.10.20-postgres-tomcat
 - Architectures:
     amd64:
@@ -262,8 +319,6 @@ Blocks:
   File: ""
   GitCommit: bbe121aa2b2bef51d89f9bd687a3624cf54ef390
   Tags:
-  - 16-mariadb-tomcat
-  - 16.10-mariadb-tomcat
   - 16.10.20-mariadb-tomcat
 - Architectures:
     amd64:
@@ -14796,6 +14851,10 @@ KnownTags:
   16.10.20-mariadb-tomcat: {}
   16.10.20-mysql-tomcat: {}
   16.10.20-postgres-tomcat: {}
+  16.10.21: {}
+  16.10.21-mariadb-tomcat: {}
+  16.10.21-mysql-tomcat: {}
+  16.10.21-postgres-tomcat: {}
   "17": {}
   17-mariadb-tomcat: {}
   17-mysql-tomcat: {}

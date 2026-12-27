@@ -71,6 +71,8 @@
     "nd24.04-non-free": {},
     "nd25.04": {},
     "nd25.04-non-free": {},
+    "nd26.04": {},
+    "nd26.04-non-free": {},
     "nd70": {},
     "nd70-non-free": {},
     "nd80": {},
@@ -82,6 +84,8 @@
     "non-free": {},
     "plucky": {},
     "plucky-non-free": {},
+    "resolute": {},
+    "resolute-non-free": {},
     "sid": {},
     "sid-non-free": {},
     "stretch": {},
@@ -119,7 +123,7 @@
           "File": ""
         }
       },
-      "GitCommit": "73fc2f1797f390fe12b22d663af09fb1f9a90fd0",
+      "GitCommit": "6dde89b91f9147082321529ffdd09a7fd6a5cdb6",
       "Directory": "dockerfiles/jammy",
       "File": ""
     },
@@ -144,7 +148,7 @@
           "File": ""
         }
       },
-      "GitCommit": "73fc2f1797f390fe12b22d663af09fb1f9a90fd0",
+      "GitCommit": "6dde89b91f9147082321529ffdd09a7fd6a5cdb6",
       "Directory": "dockerfiles/jammy-non-free",
       "File": ""
     },
@@ -169,7 +173,7 @@
           "File": ""
         }
       },
-      "GitCommit": "73fc2f1797f390fe12b22d663af09fb1f9a90fd0",
+      "GitCommit": "6dde89b91f9147082321529ffdd09a7fd6a5cdb6",
       "Directory": "dockerfiles/noble",
       "File": ""
     },
@@ -194,8 +198,316 @@
           "File": ""
         }
       },
-      "GitCommit": "73fc2f1797f390fe12b22d663af09fb1f9a90fd0",
+      "GitCommit": "6dde89b91f9147082321529ffdd09a7fd6a5cdb6",
       "Directory": "dockerfiles/noble-non-free",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "resolute",
+        "nd26.04"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6dde89b91f9147082321529ffdd09a7fd6a5cdb6",
+      "Directory": "dockerfiles/resolute",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "resolute-non-free",
+        "nd26.04-non-free"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6dde89b91f9147082321529ffdd09a7fd6a5cdb6",
+      "Directory": "dockerfiles/resolute-non-free",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "bookworm",
+        "nd120"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6dde89b91f9147082321529ffdd09a7fd6a5cdb6",
+      "Directory": "dockerfiles/bookworm",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "bookworm-non-free",
+        "nd120-non-free"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6dde89b91f9147082321529ffdd09a7fd6a5cdb6",
+      "Directory": "dockerfiles/bookworm-non-free",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "trixie",
+        "nd130",
+        "latest"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6dde89b91f9147082321529ffdd09a7fd6a5cdb6",
+      "Directory": "dockerfiles/trixie",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "trixie-non-free",
+        "nd130-non-free",
+        "non-free"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6dde89b91f9147082321529ffdd09a7fd6a5cdb6",
+      "Directory": "dockerfiles/trixie-non-free",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "forky",
+        "nd140"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6dde89b91f9147082321529ffdd09a7fd6a5cdb6",
+      "Directory": "dockerfiles/forky",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "forky-non-free",
+        "nd140-non-free"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6dde89b91f9147082321529ffdd09a7fd6a5cdb6",
+      "Directory": "dockerfiles/forky-non-free",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "sid",
+        "nd"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6dde89b91f9147082321529ffdd09a7fd6a5cdb6",
+      "Directory": "dockerfiles/sid",
+      "File": ""
+    },
+    {
+      "Tags": [
+        "sid-non-free",
+        "nd-non-free"
+      ],
+      "Architectures": {
+        "amd64": {
+          "Architecture": "amd64",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "arm64v8": {
+          "Architecture": "arm64v8",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        },
+        "i386": {
+          "Architecture": "i386",
+          "Directory": "",
+          "GitFetch": "",
+          "GitCommit": "",
+          "File": ""
+        }
+      },
+      "GitCommit": "6dde89b91f9147082321529ffdd09a7fd6a5cdb6",
+      "Directory": "dockerfiles/sid-non-free",
       "File": ""
     },
     {
@@ -260,264 +572,6 @@
       },
       "GitCommit": "73fc2f1797f390fe12b22d663af09fb1f9a90fd0",
       "Directory": "dockerfiles/bullseye-non-free",
-      "File": ""
-    },
-    {
-      "Tags": [
-        "bookworm",
-        "nd120"
-      ],
-      "Architectures": {
-        "amd64": {
-          "Architecture": "amd64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm64v8": {
-          "Architecture": "arm64v8",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "i386": {
-          "Architecture": "i386",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        }
-      },
-      "GitCommit": "73fc2f1797f390fe12b22d663af09fb1f9a90fd0",
-      "Directory": "dockerfiles/bookworm",
-      "File": ""
-    },
-    {
-      "Tags": [
-        "bookworm-non-free",
-        "nd120-non-free"
-      ],
-      "Architectures": {
-        "amd64": {
-          "Architecture": "amd64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm64v8": {
-          "Architecture": "arm64v8",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "i386": {
-          "Architecture": "i386",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        }
-      },
-      "GitCommit": "73fc2f1797f390fe12b22d663af09fb1f9a90fd0",
-      "Directory": "dockerfiles/bookworm-non-free",
-      "File": ""
-    },
-    {
-      "Tags": [
-        "trixie",
-        "nd130",
-        "latest"
-      ],
-      "Architectures": {
-        "amd64": {
-          "Architecture": "amd64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm64v8": {
-          "Architecture": "arm64v8",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "i386": {
-          "Architecture": "i386",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        }
-      },
-      "GitCommit": "73fc2f1797f390fe12b22d663af09fb1f9a90fd0",
-      "Directory": "dockerfiles/trixie",
-      "File": ""
-    },
-    {
-      "Tags": [
-        "trixie-non-free",
-        "nd130-non-free",
-        "non-free"
-      ],
-      "Architectures": {
-        "amd64": {
-          "Architecture": "amd64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm64v8": {
-          "Architecture": "arm64v8",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "i386": {
-          "Architecture": "i386",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        }
-      },
-      "GitCommit": "73fc2f1797f390fe12b22d663af09fb1f9a90fd0",
-      "Directory": "dockerfiles/trixie-non-free",
-      "File": ""
-    },
-    {
-      "Tags": [
-        "forky",
-        "nd140"
-      ],
-      "Architectures": {
-        "amd64": {
-          "Architecture": "amd64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm64v8": {
-          "Architecture": "arm64v8",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "i386": {
-          "Architecture": "i386",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        }
-      },
-      "GitCommit": "73fc2f1797f390fe12b22d663af09fb1f9a90fd0",
-      "Directory": "dockerfiles/forky",
-      "File": ""
-    },
-    {
-      "Tags": [
-        "forky-non-free",
-        "nd140-non-free"
-      ],
-      "Architectures": {
-        "amd64": {
-          "Architecture": "amd64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm64v8": {
-          "Architecture": "arm64v8",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "i386": {
-          "Architecture": "i386",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        }
-      },
-      "GitCommit": "73fc2f1797f390fe12b22d663af09fb1f9a90fd0",
-      "Directory": "dockerfiles/forky-non-free",
-      "File": ""
-    },
-    {
-      "Tags": [
-        "sid",
-        "nd"
-      ],
-      "Architectures": {
-        "amd64": {
-          "Architecture": "amd64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm64v8": {
-          "Architecture": "arm64v8",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "i386": {
-          "Architecture": "i386",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        }
-      },
-      "GitCommit": "73fc2f1797f390fe12b22d663af09fb1f9a90fd0",
-      "Directory": "dockerfiles/sid",
-      "File": ""
-    },
-    {
-      "Tags": [
-        "sid-non-free",
-        "nd-non-free"
-      ],
-      "Architectures": {
-        "amd64": {
-          "Architecture": "amd64",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "arm64v8": {
-          "Architecture": "arm64v8",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        },
-        "i386": {
-          "Architecture": "i386",
-          "Directory": "",
-          "GitFetch": "",
-          "GitCommit": "",
-          "File": ""
-        }
-      },
-      "GitCommit": "73fc2f1797f390fe12b22d663af09fb1f9a90fd0",
-      "Directory": "dockerfiles/sid-non-free",
       "File": ""
     },
     {
